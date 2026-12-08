@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+spyne
+lxml
+zeep
+strawberry-graphql[fastapi]
+grpcio
+grpcio-tools
+pydantic
+pytest
+httpx
+locust
+pandas
+matplotlib
