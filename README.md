@@ -3,6 +3,7 @@
 **Disciplina:** Computação Distribuída
 
 | Nome | Matrícula |
+|---|---|
 | Marcelo Souto Cruz | 2224167 |
 
 ## Objetivo e serviço
