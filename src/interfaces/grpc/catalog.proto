@@ -1,0 +1,91 @@
+syntax = "proto3";
+package catalog;
+
+message Empty {}
+message Ack { bool ok = 1; }
+message Id { optional int32 entity_id = 1; }
+message Membership {
+  optional int32 entity_id = 1;
+  optional int32 music_id = 2;
+}
+
+message User {
+  int32 id = 1;
+  string name = 2;
+  int32 age = 3;
+}
+message UserList { repeated User items = 1; }
+
+message Music {
+  int32 id = 1;
+  string name = 2;
+  string artist = 3;
+}
+message MusicList { repeated Music items = 1; }
+
+message Playlist {
+  int32 id = 1;
+  string name = 2;
+  int32 owner_id = 3;
+  repeated int32 music_ids = 4;
+}
+message PlaylistList { repeated Playlist items = 1; }
+
+message CreateUserRequest {
+  string name = 1;
+  optional int32 age = 2;
+}
+
+message UpdateUserRequest {
+  optional int32 entity_id = 1;
+  string name = 2;
+  optional int32 age = 3;
+}
+
+message CreateMusicRequest {
+  string name = 1;
+  string artist = 2;
+}
+
+message UpdateMusicRequest {
+  optional int32 entity_id = 1;
+  string name = 2;
+  string artist = 3;
+}
+
+message CreatePlaylistRequest {
+  string name = 1;
+  optional int32 owner_id = 2;
+  repeated int32 music_ids = 3;
+}
+
+message UpdatePlaylistRequest {
+  optional int32 entity_id = 1;
+  string name = 2;
+  optional int32 owner_id = 3;
+  repeated int32 music_ids = 4;
+}
+
+service MusicCatalog {
+  rpc Health (Empty) returns (Ack);
+  rpc CreateUser (CreateUserRequest) returns (User);
+  rpc GetUser (Id) returns (User);
+  rpc ListUser (Empty) returns (UserList);
+  rpc UpdateUser (UpdateUserRequest) returns (User);
+  rpc DeleteUser (Id) returns (Ack);
+  rpc CreateMusic (CreateMusicRequest) returns (Music);
+  rpc GetMusic (Id) returns (Music);
+  rpc ListMusic (Empty) returns (MusicList);
+  rpc UpdateMusic (UpdateMusicRequest) returns (Music);
+  rpc DeleteMusic (Id) returns (Ack);
+  rpc CreatePlaylist (CreatePlaylistRequest) returns (Playlist);
+  rpc GetPlaylist (Id) returns (Playlist);
+  rpc ListPlaylist (Empty) returns (PlaylistList);
+  rpc UpdatePlaylist (UpdatePlaylistRequest) returns (Playlist);
+  rpc DeletePlaylist (Id) returns (Ack);
+  rpc ListUserPlaylists (Id) returns (PlaylistList);
+  rpc ListPlaylistMusic (Id) returns (MusicList);
+  rpc ListMusicPlaylists (Id) returns (PlaylistList);
+  rpc AddPlaylistMusic (Membership) returns (Playlist);
+  rpc RemovePlaylistMusic (Membership) returns (Playlist);
+}

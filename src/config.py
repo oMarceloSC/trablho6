@@ -1,0 +1,8 @@
+HOST = "127.0.0.1"
+PORTS = {"rest": 8001, "soap": 8002, "graphql": 8003, "grpc": 50051}
+THREADS = 32
+MAX_INT32 = 2**31 - 1
+SEED = 42
+USER_COUNT = 1000
+MUSIC_COUNT = 5000
+PLAYLIST_COUNT = 2000

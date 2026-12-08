@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "technology": "graphql",
+    "scenario": "moderada",
+    "users": 50,
+    "repetition": 3,
+    "duration_s": 60,
+    "warmup_s": 15,
+    "rate": 20,
+    "wait_s": 0.2,
+    "threads": 32,
+    "server_processes": 1,
+    "timeout_s": 30,
+    "host": "127.0.0.1",
+    "port": 8003,
+    "seed": 42,
+    "dataset": {
+      "users": 1000,
+      "music": 5000,
+      "playlists": 2000,
+      "min_songs": 5,
+      "max_songs": 20
+    },
+    "client": "HTTPX"
+  },
+  "machine": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 12,
+    "ram_bytes": 17101094912,
+    "python": "3.11.9",
+    "libraries": {
+      "fastapi": "0.165.2",
+      "uvicorn": "0.56.0",
+      "spyne": "2.14.0",
+      "lxml": "6.2.1",
+      "zeep": "4.3.3",
+      "strawberry-graphql": "0.345.3",
+      "grpcio": "1.86.0",
+      "grpcio-tools": "1.86.0",
+      "protobuf": "7.36.2",
+      "pydantic": "2.14.4",
+      "pytest": "9.2.0",
+      "httpx": "0.29.0",
+      "requests": "2.34.2",
+      "locust": "2.48.0",
+      "gevent": "26.9.0",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "summary": {
+    "requests": 2374,
+    "failures": 0,
+    "peak_in_flight": 50,
+    "setup_barrier": true
+  },
+  "server_exit_code_before_cleanup": null,
+  "started_at": "2026-12-08T17:17:48.620165+00:00",
+  "finished_at": "2026-12-08T17:19:22.134440+00:00"
+}

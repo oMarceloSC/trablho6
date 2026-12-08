@@ -1,0 +1,689 @@
+operation,latency_ms,payload_bytes,success,error
+ListUserPlaylists,6669.908399999258,994,True,
+ListUserPlaylists,6670.146299991757,4351,True,
+ListUser,6729.7727999975905,91075,True,
+ListUser,6799.135900000692,91075,True,
+ListUserPlaylists,6800.4130000044825,1503,True,
+ListPlaylistMusic,6801.5136999893,2169,True,
+ListUser,6880.24649998988,91075,True,
+ListMusic,7193.053800001508,540919,True,
+ListUserPlaylists,7195.2162999950815,901,True,
+ListUserPlaylists,7031.812600005651,1356,True,
+ListMusic,7351.4099000021815,540919,True,
+ListUserPlaylists,6256.432099995436,625,True,
+ListPlaylistMusic,6255.327700011549,1188,True,
+ListPlaylistMusic,6254.474599991227,1721,True,
+ListUserPlaylists,6255.1863999979105,1353,True,
+ListMusicPlaylists,6256.3718000019435,5644,True,
+ListUserPlaylists,6056.70139999711,810,True,
+ListMusicPlaylists,6265.463899995666,4974,True,
+ListMusicPlaylists,6266.821800003527,2667,True,
+ListPlaylistMusic,6269.04340001056,1945,True,
+ListPlaylistMusic,6269.352999996045,1296,True,
+ListUserPlaylists,5004.785500001162,933,True,
+ListMusic,7242.609599998104,540919,True,
+ListMusic,6108.380700010457,540919,True,
+ListMusicPlaylists,2817.230600005132,3532,True,
+ListUser,3282.1251999994274,91075,True,
+ListUser,3351.9978999975137,91075,True,
+ListMusicPlaylists,2420.1536999898963,3471,True,
+ListMusicPlaylists,1423.8509999995586,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1422.9669000051217,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListUser,1425.4535000072792,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListUser,1424.3122000043513,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListPlaylistMusic,1423.3640999882482,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListPlaylistMusic,1789.8262000089744,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1793.9933000016026,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListPlaylistMusic,1793.8070000091102,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1793.0328999937046,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusic,1791.3618000020506,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1791.3570999953663,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListUserPlaylists,1792.449000000488,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusic,1789.8754000052577,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1793.7670999963302,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusic,1793.7759999913396,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1791.734300000826,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListUser,1792.8110999928322,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListUser,1793.67889999412,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1795.1028999959817,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusicPlaylists,1796.4680999866687,3405,True,
+ListUserPlaylists,1797.1637999871746,810,True,
+ListPlaylistMusic,1797.9150000028312,2385,True,
+ListPlaylistMusic,1800.21940000006,1408,True,
+ListUser,1891.0550000000512,91075,True,
+ListUser,1963.5510999942198,91075,True,
+ListUser,2032.1825999999419,91075,True,
+ListUser,360.45600000943523,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListPlaylistMusic,403.768799995305,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListPlaylistMusic,403.36980001302436,0,False,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+ListMusic,4857.067699995241,540919,True,
+ListUserPlaylists,3426.430799998343,934,True,
+ListUser,3516.7759000032675,91075,True,
+ListMusic,3856.3228999992134,540919,True,
+ListUserPlaylists,3856.6610000125365,2061,True,
+ListMusic,4194.43780000438,540919,True,
+ListUserPlaylists,4195.304100008798,1478,True,
+ListPlaylistMusic,4182.656999997562,1518,True,
+ListPlaylistMusic,4182.027600007132,1618,True,
+ListMusicPlaylists,4183.414700004505,6076,True,
+ListMusic,4630.20189999952,540919,True,
+ListUser,4698.869800005923,91075,True,
+ListMusicPlaylists,4701.4008999976795,5149,True,
+ListUser,4787.1978000039235,91075,True,
+ListPlaylistMusic,4787.728100011009,1405,True,
+ListMusicPlaylists,4789.294999995036,3112,True,
+ListMusicPlaylists,4742.086099999142,2209,True,
+ListMusicPlaylists,4788.002300003427,3240,True,
+ListUser,4891.408399998909,91075,True,
+ListMusicPlaylists,4889.611499995226,3787,True,
+ListUser,4960.308599998825,91075,True,
+ListMusicPlaylists,4961.314200001652,1352,True,
+ListUserPlaylists,4959.798600000795,686,True,
+ListUser,5023.610499993083,91075,True,
+ListMusicPlaylists,5025.798899994697,3963,True,
+ListPlaylistMusic,5026.533500000369,1619,True,
+ListMusic,6098.382500000298,540919,True,
+ListUser,6253.920900009689,91075,True,
+ListPlaylistMusic,6253.663600000436,1517,True,
+ListUserPlaylists,6253.679199988255,994,True,
+ListMusic,6568.595999997342,540919,True,
+ListMusic,6913.97570000845,540919,True,
+ListUserPlaylists,6915.939200000139,2471,True,
+ListUser,6985.096499993233,91075,True,
+ListMusicPlaylists,6931.947199991555,5451,True,
+ListUserPlaylists,6872.236299997894,624,True,
+ListMusic,7407.410699990578,540919,True,
+ListMusic,6037.76010000729,540919,True,
+ListMusic,9385.810699997819,540919,True,
+ListUser,5039.996699997573,91075,True,
+ListMusicPlaylists,5040.952399998787,4335,True,
+ListUserPlaylists,5356.0025000042515,1868,True,
+ListUserPlaylists,5356.583499989938,1628,True,
+ListUser,5414.87930000585,91075,True,
+ListPlaylistMusic,5315.210100001423,1081,True,
+ListUserPlaylists,5221.857899989118,2471,True,
+ListUser,4952.524399996037,91075,True,
+ListMusic,5275.29420000792,540919,True,
+ListUserPlaylists,5221.779800005606,296,True,
+ListPlaylistMusic,5146.46509999875,1087,True,
+ListMusic,5463.896999994176,540919,True,
+ListMusic,6057.963400002336,540919,True,
+ListMusicPlaylists,6061.024900001939,2191,True,
+ListPlaylistMusic,6797.11889999453,1303,True,
+ListPlaylistMusic,6797.841399995377,1829,True,
+ListUser,6868.49729999085,91075,True,
+ListUserPlaylists,6829.420599999139,1483,True,
+ListUserPlaylists,6771.296499995515,2998,True,
+ListUserPlaylists,6678.484200005187,654,True,
+ListUserPlaylists,6289.778699996532,296,True,
+ListMusicPlaylists,6214.121699988027,3692,True,
+ListUserPlaylists,6150.410499991267,1686,True,
+ListMusic,7200.060499992105,540919,True,
+ListMusic,7319.722099986393,540919,True,
+ListUserPlaylists,5278.06340000825,1084,True,
+ListUserPlaylists,5279.566899989732,1265,True,
+ListMusicPlaylists,5280.216999992263,813,True,
+ListPlaylistMusic,5281.193200004054,1192,True,
+ListUser,5006.001699992339,91075,True,
+ListMusic,5341.268499993021,540919,True,
+ListUserPlaylists,5342.611699990812,993,True,
+ListPlaylistMusic,5343.571200006409,1949,True,
+ListPlaylistMusic,5344.373799991445,1193,True,
+ListUserPlaylists,5144.408699998166,1110,True,
+ListMusic,6063.871199992718,540919,True,
+ListMusicPlaylists,2017.600899998797,299,True,
+ListPlaylistMusic,2018.080199995893,2057,True,
+ListUser,31960.98269999493,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,31962.316300006933,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,3105.782900005579,1482,True,
+ListPlaylistMusic,3121.3908000063384,1078,True,
+ListUserPlaylists,3136.8190000066534,1842,True,
+ListUserPlaylists,3135.836500005098,1230,True,
+ListPlaylistMusic,3136.155299987877,1193,True,
+ListPlaylistMusic,3137.1489000011934,1942,True,
+ListUserPlaylists,3137.088700008462,296,True,
+ListUserPlaylists,3137.4639999994542,2384,True,
+ListMusicPlaylists,3138.1213999993633,2818,True,
+ListUser,3205.1749999955064,91075,True,
+ListMusicPlaylists,3206.110400002217,1451,True,
+ListUser,3264.8735999973724,91075,True,
+ListUserPlaylists,3264.027100012754,1323,True,
+ListMusicPlaylists,3264.4259000080638,4805,True,
+ListPlaylistMusic,3265.306600005715,2382,True,
+ListMusicPlaylists,3265.912399991066,2783,True,
+ListMusic,3627.810399993905,540919,True,
+ListMusic,3938.5381000029156,540919,True,
+ListMusic,4281.532799999695,540919,True,
+ListUser,4352.980199997546,91075,True,
+ListMusicPlaylists,4355.605099990498,6094,True,
+ListMusic,6162.984499998856,540919,True,
+ListMusic,6438.403500011191,540919,True,
+ListUserPlaylists,5072.111999994377,717,True,
+ListPlaylistMusic,5074.375600001076,2061,True,
+ListUser,5153.138699999545,91075,True,
+ListUser,5219.534699994256,91075,True,
+ListUserPlaylists,5203.682100007427,1601,True,
+ListMusicPlaylists,5204.635300004156,3073,True,
+ListMusicPlaylists,5203.892699995777,4889,True,
+ListPlaylistMusic,5204.696699991473,2167,True,
+ListUser,5277.624599999399,91075,True,
+ListMusic,5613.123200004338,540919,True,
+ListUserPlaylists,5614.5383999974,3267,True,
+ListMusicPlaylists,5616.539599999669,2776,True,
+ListUserPlaylists,5618.411799994647,1056,True,
+ListUserPlaylists,5619.149699996342,1442,True,
+ListMusicPlaylists,5619.7670999972615,1697,True,
+ListMusicPlaylists,5594.531199996709,5197,True,
+ListMusicPlaylists,5592.089700003271,2122,True,
+ListMusicPlaylists,5592.489900009241,3973,True,
+ListMusic,5924.807199990028,540919,True,
+ListUserPlaylists,5890.864999993937,296,True,
+ListUserPlaylists,5892.487899996922,2055,True,
+ListMusicPlaylists,5892.765800002962,1025,True,
+ListMusicPlaylists,5895.304899997427,6734,True,
+ListMusicPlaylists,5896.510100006708,1696,True,
+ListPlaylistMusic,5899.19209999789,2054,True,
+ListPlaylistMusic,5899.183300003642,1298,True,
+ListMusic,6226.833699998679,540919,True,
+ListPlaylistMusic,6228.705300003639,972,True,
+ListUser,6286.118100004387,91075,True,
+ListUser,6358.2101999927545,91075,True,
+ListUser,6424.905400010175,91075,True,
+ListUserPlaylists,6426.754100000835,296,True,
+ListMusic,6745.7806000020355,540919,True,
+ListPlaylistMusic,6746.722500000033,1408,True,
+ListPlaylistMusic,6667.2816999926,2272,True,
+ListMusicPlaylists,4123.2337999972515,3285,True,
+ListMusicPlaylists,4124.922500006505,5637,True,
+ListUser,4194.031199993333,91075,True,
+ListMusic,4506.466299993917,540919,True,
+ListUser,4567.50920000195,91075,True,
+ListUser,4635.5198999954155,91075,True,
+ListUser,4691.8524999928195,91075,True,
+ListUser,4742.501800006721,91075,True,
+ListMusic,7904.521899996325,540919,True,
+ListPlaylistMusic,5030.022000006284,1192,True,
+ListPlaylistMusic,5031.341200010502,1296,True,
+ListUser,5088.250899993,91075,True,
+ListMusicPlaylists,5089.722399992752,3363,True,
+ListUser,5150.806000005105,91075,True,
+ListMusicPlaylists,5151.56030000071,2214,True,
+ListMusicPlaylists,5152.126599990879,3087,True,
+ListPlaylistMusic,5152.377499995055,1402,True,
+ListMusic,5486.4786000107415,540919,True,
+ListUserPlaylists,5487.67869999574,1452,True,
+ListUserPlaylists,5370.665700000245,984,True,
+ListPlaylistMusic,5292.330500000389,1733,True,
+ListMusic,7707.527500009746,540919,True,
+ListMusicPlaylists,4594.563999999082,6273,True,
+ListUserPlaylists,4592.326900004991,296,True,
+ListMusicPlaylists,4592.493499992997,3099,True,
+ListUser,4657.947100000456,91075,True,
+ListPlaylistMusic,4659.050299989758,1300,True,
+ListPlaylistMusic,4660.331200007931,2374,True,
+ListMusic,4977.5932999909855,540919,True,
+ListMusic,5289.257800002815,540919,True,
+ListUserPlaylists,5289.589799998794,296,True,
+ListUser,5355.286200006958,91075,True,
+ListUserPlaylists,5356.879400002072,2331,True,
+ListMusicPlaylists,5358.195599997998,3373,True,
+ListUser,5436.591599995154,91075,True,
+ListMusic,5835.342400008813,540919,True,
+ListUserPlaylists,5836.884300006204,296,True,
+ListPlaylistMusic,5837.195599990082,1406,True,
+ListMusic,6204.128500001389,540919,True,
+ListUser,6277.149200002896,91075,True,
+ListPlaylistMusic,6277.979799997411,976,True,
+ListUser,6344.590499997139,91075,True,
+ListUserPlaylists,6345.364200009499,1573,True,
+ListUser,6419.464800012065,91075,True,
+ListMusic,6812.848400004441,540919,True,
+ListUserPlaylists,6813.759600001504,838,True,
+ListPlaylistMusic,6817.172800001572,1618,True,
+ListMusicPlaylists,6818.813299993053,2543,True,
+ListMusic,7213.485999993281,540919,True,
+ListUser,7301.630200003274,91075,True,
+ListUserPlaylists,7302.815400005784,900,True,
+ListUserPlaylists,7303.432000000612,653,True,
+ListPlaylistMusic,7305.052399999113,2274,True,
+ListMusicPlaylists,7306.4776999963215,4714,True,
+ListMusicPlaylists,7307.335599994985,2489,True,
+ListPlaylistMusic,7308.002100005979,1408,True,
+ListUser,7207.498499992653,91075,True,
+ListUser,7277.157599994098,91075,True,
+ListPlaylistMusic,5861.515399999917,1508,True,
+ListPlaylistMusic,5862.350399998832,1937,True,
+ListMusicPlaylists,5863.072899999679,2420,True,
+ListUserPlaylists,5864.0442000032635,1868,True,
+ListMusicPlaylists,35530.23679999751,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35529.910900004325,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35529.10329999577,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35530.87020000385,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35531.05279999727,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35530.76200000942,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35530.431200008024,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35530.114799999865,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35531.19790001074,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35531.039199995575,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35531.11940000963,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,5891.448299997137,1363,True,
+ListMusicPlaylists,5892.2397999995155,1543,True,
+ListMusic,8195.89060000726,540919,True,
+ListUser,6831.600000004983,91075,True,
+ListUserPlaylists,6832.331099998555,2024,True,
+ListUserPlaylists,6832.606800002395,779,True,
+ListMusicPlaylists,6833.131099992897,2539,True,
+ListUserPlaylists,6833.340700002736,296,True,
+ListUserPlaylists,6833.259099992574,296,True,
+ListUserPlaylists,6832.703100008075,1352,True,
+ListUserPlaylists,6833.000600003288,841,True,
+ListMusicPlaylists,6637.518400006229,2118,True,
+ListUser,6696.123899993836,91075,True,
+ListUser,6757.032399997115,91075,True,
+ListUser,6831.365199992433,91075,True,
+ListPlaylistMusic,4427.090800003498,1733,True,
+ListMusic,7655.4636000073515,540919,True,
+ListMusic,7983.624000000418,540919,True,
+ListMusic,8306.925199998659,540919,True,
+ListPlaylistMusic,37963.07699999306,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,37963.94619999046,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,37962.280199993984,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,37960.751700011315,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,37963.85269999155,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,37961.96200000122,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,37960.46930000011,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,37959.94000000064,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,37963.44730000419,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,37961.8521000084,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,37965.1426999917,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35631.58970000222,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35631.36649999069,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35630.87589999486,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,37985.0657999923,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,35633.417699995334,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35629.20540000778,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,35628.929699989385,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,37987.07379998814,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35635.68199999281,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35631.85579999117,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35631.477999995695,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35629.09289999516,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35630.24959999893,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35628.91270000546,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35628.37019999279,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35627.59770000412,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35623.715199995786,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35623.48869998823,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,35623.03320001229,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35625.1043999946,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35628.51330000558,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,35626.531000001705,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32178.34889999358,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32177.91230000148,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32177.54099999729,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32175.776699994458,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32176.917100005085,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,35625.41389999387,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,35625.510300000315,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35625.2303999936,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,35626.45700000576,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,35625.573299999814,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,35626.82569999015,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32127.969599998323,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32127.533000006224,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32123.419200011995,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32130.019399992307,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32126.43959998968,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32124.878899994656,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32123.29609999142,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32121.587899993756,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32123.115499998676,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32121.241000000737,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32120.716100005666,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,34244.10589999752,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,34243.10410000908,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,34245.58519999846,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,34244.36740000965,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,34243.70039999485,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,34244.413099993835,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,34244.507900002645,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,34244.3454000022,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,34241.179500008,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,34244.33950000093,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,34244.13029999414,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,32513.059800010524,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32511.90700000734,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32511.479099994176,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32509.926099999575,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32509.67350001156,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32506.514099994092,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32126.42539999797,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32512.56979999016,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32126.516799995443,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32126.102700000047,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32126.889299994218,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32126.851199995144,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32126.906999998027,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,32126.50169999688,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32126.27559999237,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32126.38159999915,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32126.12609998905,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32125.826999996207,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,32125.199200003408,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32122.87859999924,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32122.11579999712,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,32120.962100001634,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,32119.89509999694,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,32119.715300010284,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,32121.063600003254,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,31939.486000002944,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,31907.31439999945,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,31906.50050000113,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,4747.007099998882,540919,True,
+ListPlaylistMusic,4747.859700000845,1734,True,
+ListPlaylistMusic,4747.49840000004,1192,True,
+ListMusic,5102.106000005733,540919,True,
+ListUserPlaylists,5101.302900002338,1173,True,
+ListMusic,5424.298500001896,540919,True,
+ListPlaylistMusic,5425.8791000029305,2485,True,
+ListUser,5497.675300008268,91075,True,
+ListPlaylistMusic,5498.874599987175,1294,True,
+ListMusic,5821.486400003778,540919,True,
+ListPlaylistMusic,5822.493400002713,1080,True,
+ListPlaylistMusic,5824.517200002447,1942,True,
+ListMusicPlaylists,2988.3526000048732,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2986.0738000134006,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2987.0708999951603,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2985.406599997077,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2964.1218000033405,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2979.1569000080926,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2981.9373000063933,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2987.5230999896303,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2976.8655999941984,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2958.37589999428,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2964.929099995061,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2984.729400006472,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2970.410699999775,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2976.517300005071,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2980.2425999951083,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2976.5198999957647,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2972.24049999204,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2968.5757999977795,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2990.452900005039,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2989.456199997221,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2982.5599000032526,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2980.8522000093944,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2975.5876999988686,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2973.913800000446,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2992.6354000053834,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2966.0024999902816,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2992.0421999995597,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2988.5716999997385,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2991.1927999928594,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2987.0865999982925,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2968.288300005952,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2984.1329000046244,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2988.4978999907617,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2983.949899993604,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2976.569999998901,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2992.3992000112776,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2980.3501999995206,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2967.7260000025854,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2975.0401000055717,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2968.945500004338,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2965.6657000014093,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2978.3793999959016,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2965.1584000093862,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2965.9472000057576,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2968.0844000104116,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2969.1895000141812,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2967.867800005479,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2975.112000000081,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2065.707600006135,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2067.068999996991,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2065.8196000003954,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2069.359600005555,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2072.087400010787,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2046.6602999949828,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2064.7133000020403,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2087.5590999930864,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2084.063599992078,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2077.683099996648,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2063.752400004887,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2092.6334999967366,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2094.0918999986025,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2092.44980000949,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2092.171899988898,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2092.04449999379,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2087.8893000044627,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2088.1303000060143,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2060.348500002874,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2085.7585999910953,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2086.7610000132117,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2066.167900004075,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2065.380500003812,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2067.4761999980547,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2091.4688000048045,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2079.776899990975,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2078.0283999920357,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2075.2380000049016,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2062.946699996246,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2086.8333999969764,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2086.418299993966,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2065.5019000114407,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2102.3204999946756,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2085.284699991462,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2063.933999990695,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,2066.0021000076085,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2081.3463000085903,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2065.310699996189,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2106.841999993776,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2100.457499996992,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2091.1505999974906,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2090.4849999933504,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2082.1865999896545,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,2077.4433000042336,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,2074.217300003511,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,2090.234599992982,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2088.8802999979816,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,2087.0824000012362,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,10583.416800000123,540919,True,
+ListPlaylistMusic,8166.108100005658,1624,True,
+ListMusicPlaylists,8166.364899996552,1723,True,
+ListMusic,8541.481299995212,540919,True,
+ListMusicPlaylists,8543.447399992147,3099,True,
+ListMusic,8908.478700002888,540919,True,
+ListUser,8978.724599990528,91075,True,
+ListMusic,9310.903699995833,540919,True,
+ListUser,9382.925400001113,91075,True,
+ListPlaylistMusic,9383.886700001312,1727,True,
+ListMusicPlaylists,9384.448999990127,2393,True,
+ListUserPlaylists,9385.045699993498,3239,True,
+ListMusic,9747.07070000295,540919,True,
+ListPlaylistMusic,9748.061799997231,1081,True,
+ListUser,9824.253200000385,91075,True,
+ListMusicPlaylists,9816.625199993723,2730,True,
+ListPlaylistMusic,9817.40099999297,1518,True,
+ListMusicPlaylists,9818.844599998556,5214,True,
+ListUserPlaylists,9819.394499994814,779,True,
+ListMusicPlaylists,9820.504000002984,3027,True,
+ListUserPlaylists,9821.082499998738,1753,True,
+ListUser,9882.351899999776,91075,True,
+ListMusicPlaylists,9883.017499989364,3580,True,
+ListUserPlaylists,9883.284499999718,1601,True,
+ListMusic,10193.201900008717,540919,True,
+ListMusic,10556.97269999655,540919,True,
+ListMusic,11304.376500003855,540919,True,
+ListPlaylistMusic,11305.82449999929,1517,True,
+ListPlaylistMusic,11296.613500002422,972,True,
+ListPlaylistMusic,11296.069300005911,1193,True,
+ListPlaylistMusic,11264.68140000361,2160,True,
+ListMusicPlaylists,11264.383900008397,1578,True,
+ListUser,11336.067299998831,91075,True,
+ListUser,11405.108700011624,91075,True,
+ListUserPlaylists,11408.391999997548,746,True,
+ListPlaylistMusic,11409.066099993652,1298,True,
+ListPlaylistMusic,11409.396500006551,866,True,
+ListUser,11483.464399992954,91075,True,
+ListMusic,11853.86849999486,540919,True,
+ListPlaylistMusic,11854.566999987583,1297,True,
+ListMusicPlaylists,11855.22719999426,2485,True,
+ListPlaylistMusic,11855.60589999659,973,True,
+ListUser,11924.868300004164,91075,True,
+ListUserPlaylists,11925.050700010615,296,True,
+ListPlaylistMusic,11926.483599992935,1844,True,
+ListUserPlaylists,11792.222999996739,1260,True,
+ListMusic,12281.308100005845,540919,True,
+ListMusicPlaylists,8947.053399999277,3060,True,
+ListMusicPlaylists,8946.228599990718,3087,True,
+ListUser,9008.03330000781,91075,True,
+ListPlaylistMusic,9008.474899994326,973,True,
+ListUserPlaylists,8831.037700001616,1021,True,
+ListMusic,6552.347599994391,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6552.159500002745,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6555.852899997262,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6555.132599998615,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,6538.016900012735,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6534.771799997543,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,6533.642199996393,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,6543.22079999838,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6537.009000006947,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,6532.856799996807,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,6527.39269999438,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6529.484800004866,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6530.6377000088105,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6526.3934999966295,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6518.425299989758,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6522.438699990744,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6526.628599996911,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6525.516900001094,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6517.547600000398,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6515.167299992754,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6519.466300000204,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6493.841999996221,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6517.744299999322,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6518.453799988492,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6508.506100013619,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6518.3777999918675,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6514.459500001976,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6511.721800008672,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6501.860399992438,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6514.081100001931,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6500.439900002675,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6513.727700003074,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6505.068800004665,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6507.326800012379,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6500.084900006186,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6505.214600008912,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6499.7134000004735,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,6509.174799997709,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6513.012000010349,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6497.218700009398,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6507.756599996355,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6494.9629999900935,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUserPlaylists,6499.368700009654,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6497.5465000025,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6494.860600010725,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusicPlaylists,6515.346700005466,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListMusic,6513.080099990475,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListUser,6499.397899999167,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))"
+ListPlaylistMusic,9037.15919998649,2493,True,
+ListMusicPlaylists,9036.558899999363,3872,True,
+ListMusicPlaylists,9036.725900004967,3831,True,
+ListUserPlaylists,9037.047300007544,2206,True,
+ListPlaylistMusic,8860.375400006888,1621,True,
+ListMusic,9385.82999999926,540919,True,
+ListMusic,9545.406999997795,540919,True,
+ListPlaylistMusic,31803.16340000718,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,31802.475300006336,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,31802.491700000246,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,31801.72410000523,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,31801.56119998719,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30168.751900011557,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30167.70429999451,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30166.58040000766,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30164.153299992904,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30165.140600001905,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30166.59520000394,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30163.433499998064,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30162.026799996966,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30161.37869999511,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30159.531700002844,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30163.864100002684,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30145.168300005025,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30146.374200005084,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30144.649399997434,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30143.16009999311,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30142.744600001606,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30144.502000010107,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30142.90500000061,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30141.70490000106,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30140.596699988237,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30141.123699999298,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30140.72209999722,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,30160.804600003758,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,30153.23329999228,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30164.180699997814,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30141.160400002263,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30133.55669999146,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30155.66810000746,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30153.89580000192,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30159.676200011745,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30157.694499997888,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,26374.951100006,296,True,
+ListUserPlaylists,26734.779499995057,1055,True,
+ListMusic,27236.87730000529,540919,True,
+ListMusicPlaylists,27266.858000002685,2395,True,
+ListPlaylistMusic,27560.825300010038,1835,True,
+ListMusic,27905.75990000798,540919,True,
+ListMusicPlaylists,27910.79229999741,814,True,
+ListUser,28084.106999987853,91075,True,
+ListUser,28156.427499998244,91075,True,
+ListMusicPlaylists,27957.47290000145,2479,True,
+ListMusic,28848.38419999869,540919,True,
+ListPlaylistMusic,28647.375699991244,1298,True,
+ListPlaylistMusic,28648.553699997137,1083,True,
+ListMusic,29204.558099998394,540919,True,
+ListPlaylistMusic,28998.166400007904,974,True,
+ListMusicPlaylists,28948.048599995673,3126,True,
+ListMusicPlaylists,28948.48649999767,2673,True,
+ListPlaylistMusic,28940.336899991962,1843,True,
+ListUserPlaylists,28926.079500000924,296,True,
+ListPlaylistMusic,28926.479000001564,1082,True,
+ListUser,28990.3270000068,91075,True,
+ListMusicPlaylists,28984.15279999608,5756,True,
+ListUser,29063.891899990267,91075,True,
+ListUserPlaylists,29041.0230000125,3065,True,
+ListPlaylistMusic,29043.917600007262,1839,True,
+ListMusicPlaylists,29042.416399999638,299,True,
+ListPlaylistMusic,29043.86049999448,2497,True,
+ListUser,29117.793200013693,91075,True,
+ListUserPlaylists,29114.38790000102,2619,True,
+ListUserPlaylists,29119.00589999277,2182,True,
+ListUser,29186.361300002318,91075,True,
+ListMusicPlaylists,29181.851600005757,967,True,
+ListMusic,29664.163900000858,540919,True,
+ListUser,29699.070000002393,91075,True,
+ListMusicPlaylists,29697.12929999514,1575,True,
+ListUser,29765.96750000317,91075,True,
+ListPlaylistMusic,29772.883900004672,1409,True,
+ListUserPlaylists,29776.366499994765,2218,True,
+ListPlaylistMusic,29779.73719999136,2374,True,
+ListMusic,30076.692000002367,540919,True,
+ListPlaylistMusic,30066.266499998164,1087,True,
+ListMusicPlaylists,30067.11720000021,3154,True,
+ListMusicPlaylists,30075.783699998283,3166,True,
+ListUser,30149.7776999895,91075,True,
+ListMusic,30141.9739999983,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30141.703000001144,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30140.215200008242,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListPlaylistMusic,30139.660199987702,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30139.196999996784,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30138.887100009015,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30138.62740001059,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUser,30137.96690000163,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30137.84690000466,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,30137.673200006247,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListUserPlaylists,30137.247599996044,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusic,30137.495099988882,0,False,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)"
+ListMusicPlaylists,30489.101400002255,1548,True,

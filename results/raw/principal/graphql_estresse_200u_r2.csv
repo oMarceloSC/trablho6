@@ -1,0 +1,2735 @@
+operation,latency_ms,payload_bytes,success,error
+ListMusicPlaylists,1939.3006000027526,1000,True,
+ListUser,1936.2991999951191,37810,True,
+ListMusic,1938.4647000115365,260651,True,
+ListMusic,1941.9121999962954,260651,True,
+ListMusic,1944.9563000089256,260651,True,
+ListMusic,1948.123800000758,260651,True,
+ListPlaylistMusic,1948.044899996603,801,True,
+ListUser,1948.5869999916758,37810,True,
+ListPlaylistMusic,1948.477099998854,295,True,
+ListMusicPlaylists,1948.3370000089053,890,True,
+ListUserPlaylists,1948.186200010241,295,True,
+ListMusicPlaylists,1945.5368999915663,738,True,
+ListUser,1942.0143000024837,37810,True,
+ListUser,1941.0275999980513,37810,True,
+ListMusic,1942.9499999969266,260651,True,
+ListMusicPlaylists,1942.1809999912512,614,True,
+ListMusic,1943.9283999963664,260651,True,
+ListMusic,1947.1405999938725,260651,True,
+ListMusicPlaylists,1946.1294000066118,1080,True,
+ListUserPlaylists,1946.0247999959392,287,True,
+ListMusicPlaylists,1934.550299993134,288,True,
+ListMusic,1937.6551000023028,260651,True,
+ListUserPlaylists,1937.545400011004,120,True,
+ListMusicPlaylists,1937.4638000008417,435,True,
+ListPlaylistMusic,1937.312900001416,1084,True,
+ListMusic,1940.100399995572,260651,True,
+ListPlaylistMusic,2329.8917000065558,768,True,
+ListMusic,2359.8954000044614,260651,True,
+ListMusic,2372.3683999996865,260651,True,
+ListUser,2373.4562000026926,37810,True,
+ListPlaylistMusic,2373.4502000006614,602,True,
+ListUser,2374.097799998708,37810,True,
+ListUserPlaylists,2373.9770999964094,149,True,
+ListUserPlaylists,2373.8737999956356,167,True,
+ListUserPlaylists,2373.7934999953723,337,True,
+ListMusicPlaylists,2371.868500005803,1023,True,
+ListUser,2360.496900000726,37810,True,
+ListUser,2360.8596999984,37810,True,
+ListPlaylistMusic,2360.4136999929324,819,True,
+ListMusic,2365.159999986645,260651,True,
+ListUser,2365.8095999999205,37810,True,
+ListUserPlaylists,2365.763000008883,35,True,
+ListMusicPlaylists,2365.6390000105603,424,True,
+ListMusic,2370.0395000050776,260651,True,
+ListMusic,2373.815300001297,260651,True,
+ListMusicPlaylists,2373.724199991557,584,True,
+ListUserPlaylists,2373.6064999975497,223,True,
+ListMusic,2377.473700005794,260651,True,
+ListMusic,2379.474300003494,260651,True,
+ListMusic,2381.2122999952408,260651,True,
+ListMusic,2382.905699996627,260651,True,
+ListUser,2383.0909000098472,37810,True,
+ListPlaylistMusic,2382.8429999994114,1069,True,
+ListUserPlaylists,2382.69020000007,35,True,
+ListUserPlaylists,2382.548699999461,437,True,
+ListUser,2382.733999998891,37810,True,
+ListUserPlaylists,2382.589900007588,136,True,
+ListMusicPlaylists,2376.0991000017384,377,True,
+ListUserPlaylists,2375.6328000017675,35,True,
+ListUserPlaylists,2375.3622000076575,296,True,
+ListMusic,2376.8688999989536,260651,True,
+ListPlaylistMusic,2575.657300010789,295,True,
+ListMusic,2538.2081999996444,260651,True,
+ListUser,2538.341699997545,37810,True,
+ListUserPlaylists,2536.1812000046484,143,True,
+ListMusicPlaylists,2543.39729998901,1567,True,
+ListUser,2527.9213000030722,37810,True,
+ListUser,2528.1899999972666,37810,True,
+ListMusic,2531.61910000199,260651,True,
+ListMusicPlaylists,2531.550600004266,802,True,
+ListMusic,2536.0019999934593,260651,True,
+ListMusic,2539.5671000005677,260651,True,
+ListUserPlaylists,2539.552599992021,351,True,
+ListMusicPlaylists,2539.449500007322,1074,True,
+ListPlaylistMusic,2536.7135999986203,921,True,
+ListPlaylistMusic,2536.2673999916296,451,True,
+ListMusicPlaylists,2532.2808000055375,471,True,
+ListUserPlaylists,2531.7443999956595,35,True,
+ListPlaylistMusic,2530.375799993635,400,True,
+ListMusic,2533.464299995103,260651,True,
+ListUser,2533.984199995757,37810,True,
+ListMusicPlaylists,2533.887700003106,939,True,
+ListPlaylistMusic,2533.771100002923,973,True,
+ListPlaylistMusic,2532.12910000002,765,True,
+ListMusic,2534.8236999998335,260651,True,
+ListUser,2533.6078999971505,37810,True,
+ListPlaylistMusic,2528.378500006511,660,True,
+ListUserPlaylists,2528.062900004443,190,True,
+ListPlaylistMusic,2527.866200005519,715,True,
+ListUser,2528.0850999988616,37810,True,
+ListUser,2527.0369999925606,37810,True,
+ListMusic,2529.4542999909027,260651,True,
+ListMusic,2531.944000002113,260651,True,
+ListMusicPlaylists,2532.0085999992443,287,True,
+ListPlaylistMusic,2530.8700000023236,966,True,
+ListUserPlaylists,2523.983999999473,35,True,
+ListMusic,2557.5666000077035,260651,True,
+ListMusic,2560.9836999938125,260651,True,
+ListMusicPlaylists,2562.1701999916695,980,True,
+ListMusic,2558.8720999949146,260651,True,
+ListMusicPlaylists,2519.2405999987386,785,True,
+ListPlaylistMusic,2503.5156999947503,916,True,
+ListMusic,2506.9455000048038,260651,True,
+ListMusic,2509.598000004189,260651,True,
+ListMusic,2512.8544000035618,260651,True,
+ListPlaylistMusic,2512.6553000009153,712,True,
+ListMusic,2515.8404000103474,260651,True,
+ListUserPlaylists,2515.7648000022164,325,True,
+ListUser,2516.3975000032224,37810,True,
+ListUserPlaylists,2516.4083000126993,286,True,
+ListPlaylistMusic,2516.331499995431,296,True,
+ListMusicPlaylists,2516.2279999931343,817,True,
+ListUserPlaylists,2512.290700004087,308,True,
+ListMusic,2513.9974000048824,260651,True,
+ListUser,2514.2734000110067,37810,True,
+ListPlaylistMusic,2514.1977000021143,813,True,
+ListMusicPlaylists,2513.309699992533,1147,True,
+ListUser,2506.060100000468,37810,True,
+ListMusic,2509.8235000041313,260651,True,
+ListMusicPlaylists,2509.737500004121,977,True,
+ListPlaylistMusic,2509.6409999969183,974,True,
+ListPlaylistMusic,2508.0461999896215,604,True,
+ListUser,2508.5646999941673,37810,True,
+ListPlaylistMusic,2497.0905000081984,399,True,
+ListPlaylistMusic,2496.8597999977646,811,True,
+ListUserPlaylists,2496.650299988687,35,True,
+ListMusic,2499.980599997798,260651,True,
+ListMusicPlaylists,2499.876400004723,744,True,
+ListMusicPlaylists,2499.7416000114754,710,True,
+ListUser,2500.245299990638,37810,True,
+ListPlaylistMusic,2500.086400003056,507,True,
+ListUser,2500.5754999874625,37810,True,
+ListPlaylistMusic,2500.449600003776,705,True,
+ListPlaylistMusic,2500.3195999888703,347,True,
+ListMusic,2503.5410999989836,260651,True,
+ListMusicPlaylists,2056.651699997019,298,True,
+ListMusic,1951.2714000011329,260651,True,
+ListUser,1941.147900011856,37810,True,
+ListMusicPlaylists,1940.7909000001382,657,True,
+ListMusic,1942.7470000082394,260651,True,
+ListUserPlaylists,1942.6056000083918,183,True,
+ListPlaylistMusic,1942.355499995756,968,True,
+ListPlaylistMusic,1942.132700001821,767,True,
+ListPlaylistMusic,1940.0217000074917,770,True,
+ListUserPlaylists,1939.8931000032462,123,True,
+ListUser,1908.267099992372,37810,True,
+ListUser,1905.2968000032706,37810,True,
+ListMusicPlaylists,1905.0312000035774,161,True,
+ListUserPlaylists,1904.5582999970065,373,True,
+ListUserPlaylists,1904.3627999926684,374,True,
+ListPlaylistMusic,1904.18490000593,1023,True,
+ListUserPlaylists,1904.048700002022,120,True,
+ListPlaylistMusic,1903.9005000086036,452,True,
+ListMusic,1905.614900009823,260651,True,
+ListMusicPlaylists,1905.4793999966932,827,True,
+ListUserPlaylists,1905.3332000039518,317,True,
+ListUserPlaylists,1903.6248000047635,35,True,
+ListUserPlaylists,1903.419499998563,35,True,
+ListUser,1903.54379999917,37810,True,
+ListUserPlaylists,1903.3808999956818,536,True,
+ListMusicPlaylists,1903.1632999976864,821,True,
+ListMusicPlaylists,1903.0154000065522,533,True,
+ListUser,1902.9859000002034,37810,True,
+ListMusic,1905.9776999929454,260651,True,
+ListUserPlaylists,1905.9129999950528,270,True,
+ListMusicPlaylists,1905.7251999911387,431,True,
+ListPlaylistMusic,1905.5353000003379,453,True,
+ListUserPlaylists,1901.5514999919105,175,True,
+ListMusic,1903.6806999938563,260651,True,
+ListUserPlaylists,1903.430100006517,286,True,
+ListMusic,1906.000100003439,260651,True,
+ListMusicPlaylists,1883.7683000019751,919,True,
+ListPlaylistMusic,1883.486599996104,710,True,
+ListPlaylistMusic,1883.307700001751,347,True,
+ListMusicPlaylists,2269.3851000076393,433,True,
+ListMusic,2272.8295999986585,260651,True,
+ListMusicPlaylists,2271.604200010188,162,True,
+ListPlaylistMusic,2270.1645999914035,1013,True,
+ListPlaylistMusic,2269.990599990706,557,True,
+ListPlaylistMusic,2269.0217000053963,660,True,
+ListUser,2267.8389999928186,37810,True,
+ListMusicPlaylists,2252.70910000836,917,True,
+ListMusicPlaylists,2252.4201000051107,517,True,
+ListMusicPlaylists,2252.1872999932384,1184,True,
+ListMusic,2256.107199995313,260651,True,
+ListMusic,2259.330899993074,260651,True,
+ListMusicPlaylists,2259.2257000069367,858,True,
+ListMusic,2262.084000001778,260651,True,
+ListMusic,2263.897700002417,260651,True,
+ListUserPlaylists,2263.787499992759,485,True,
+ListUserPlaylists,2263.661899996805,120,True,
+ListUserPlaylists,2263.512499994249,159,True,
+ListUser,2263.7192999973195,37810,True,
+ListPlaylistMusic,2263.5690000024624,708,True,
+ListMusic,2265.8640000008745,260651,True,
+ListPlaylistMusic,2261.123399992357,612,True,
+ListUser,2261.619700002484,37810,True,
+ListMusicPlaylists,2261.542100008228,1311,True,
+ListUserPlaylists,2261.3427999895066,125,True,
+ListMusicPlaylists,2261.2245000054827,1143,True,
+ListMusicPlaylists,2261.1094000021694,681,True,
+ListUserPlaylists,2261.019199999282,154,True,
+ListUser,2261.55049999943,37810,True,
+ListMusic,2264.673400000902,260651,True,
+ListMusic,2268.2772999978624,260651,True,
+ListUserPlaylists,2268.198499994469,138,True,
+ListMusic,2269.9836999963736,260651,True,
+ListUserPlaylists,2269.905100009055,293,True,
+ListMusic,2273.2298000046285,260651,True,
+ListMusicPlaylists,2273.2193999981973,1035,True,
+ListUser,2273.8469000032637,37810,True,
+ListUserPlaylists,2268.8091000018176,579,True,
+ListPlaylistMusic,2268.625600001542,860,True,
+ListUser,2091.3289000018267,37810,True,
+ListUserPlaylists,2091.0647999990033,35,True,
+ListUserPlaylists,2090.923000010662,35,True,
+ListUserPlaylists,2075.8611999917775,450,True,
+ListUser,2075.8758000010857,37810,True,
+ListMusicPlaylists,2075.696500003687,591,True,
+ListPlaylistMusic,2075.5885999969905,815,True,
+ListMusicPlaylists,2075.4965000087395,36,True,
+ListMusic,2077.8817999962484,260651,True,
+ListUser,2078.128299996024,37810,True,
+ListMusic,2080.3089999972144,260651,True,
+ListUserPlaylists,2079.9161000031745,153,True,
+ListUserPlaylists,2079.7975000023143,529,True,
+ListPlaylistMusic,2079.6687999973074,500,True,
+ListPlaylistMusic,2079.5394999877317,348,True,
+ListMusicPlaylists,2079.4129999994766,585,True,
+ListUserPlaylists,2079.284000006737,35,True,
+ListUserPlaylists,2079.155499988701,386,True,
+ListMusicPlaylists,2079.03159999114,579,True,
+ListUserPlaylists,2078.881499997806,161,True,
+ListMusicPlaylists,2078.7962000031257,643,True,
+ListUser,2079.3928999919444,37810,True,
+ListPlaylistMusic,2079.3432999926154,1081,True,
+ListMusicPlaylists,2079.2572000063956,886,True,
+ListUserPlaylists,2079.1523999942,409,True,
+ListUserPlaylists,2078.9569999906234,35,True,
+ListUserPlaylists,2078.8500999915414,269,True,
+ListUser,2079.0801999974065,37810,True,
+ListPlaylistMusic,2078.9691999962088,973,True,
+ListUserPlaylists,2078.8459000032162,153,True,
+ListUser,2079.049700012547,37810,True,
+ListUserPlaylists,2078.895200000261,296,True,
+ListUser,2079.098399990471,37810,True,
+ListUser,2079.3078999995487,37810,True,
+ListMusicPlaylists,2069.9846999923466,1111,True,
+ListMusicPlaylists,2069.7434000030626,562,True,
+ListMusicPlaylists,2069.544099998893,923,True,
+ListUserPlaylists,2069.3907999957446,369,True,
+ListUser,2069.577100002789,37810,True,
+ListMusicPlaylists,2069.4519999960903,1037,True,
+ListUser,2069.638600005419,37810,True,
+ListMusicPlaylists,1492.2365000093123,327,True,
+ListUserPlaylists,1476.796300004935,35,True,
+ListUser,1478.196600000956,37810,True,
+ListUser,1478.5346999997273,37810,True,
+ListPlaylistMusic,1478.35699999996,1025,True,
+ListUser,1478.7133999925572,37810,True,
+ListUserPlaylists,1478.5781999962637,190,True,
+ListMusicPlaylists,1476.4161999919452,964,True,
+ListUserPlaylists,1476.2234999943757,408,True,
+ListUserPlaylists,1475.9941000083927,35,True,
+ListMusic,1485.9867000050144,260651,True,
+ListPlaylistMusic,1484.0597000002163,551,True,
+ListUserPlaylists,1475.8056999999098,392,True,
+ListPlaylistMusic,1475.5875999981072,401,True,
+ListMusicPlaylists,1475.4823999974178,1239,True,
+ListPlaylistMusic,1475.4022999986773,922,True,
+ListUser,1476.183000006131,37810,True,
+ListMusic,1480.2373999991687,260651,True,
+ListMusic,1484.3182999902638,260651,True,
+ListMusicPlaylists,1484.4084000069415,491,True,
+ListMusicPlaylists,1484.369700003299,615,True,
+ListUser,1482.0424000063213,37810,True,
+ListMusicPlaylists,1481.8310999980895,1401,True,
+ListPlaylistMusic,1481.714000008651,1028,True,
+ListUser,1481.9594000000507,37810,True,
+ListUser,1482.165100009297,37810,True,
+ListUserPlaylists,1482.017200003611,173,True,
+ListUserPlaylists,1481.8815000035102,579,True,
+ListMusicPlaylists,1481.7496000032406,473,True,
+ListMusic,1484.6359000075608,260651,True,
+ListMusicPlaylists,1482.035499997437,738,True,
+ListUser,1475.0697999988915,37810,True,
+ListMusic,1478.063699993072,260651,True,
+ListMusicPlaylists,1478.024700001697,389,True,
+ListMusicPlaylists,1477.877700002864,1389,True,
+ListPlaylistMusic,1476.488000000245,403,True,
+ListMusicPlaylists,1476.3409000006504,358,True,
+ListMusicPlaylists,1476.2213000067277,765,True,
+ListUser,1476.7458999995142,37810,True,
+ListUser,1477.3071000090567,37810,True,
+ListUser,1477.912100002868,37810,True,
+ListUser,2033.7654999893857,37810,True,
+ListUserPlaylists,2033.294399996521,126,True,
+ListMusicPlaylists,2033.0384999979287,302,True,
+ListPlaylistMusic,2039.82079999696,450,True,
+ListMusicPlaylists,2039.685299998382,759,True,
+ListPlaylistMusic,2039.539400007925,864,True,
+ListMusicPlaylists,2039.415999999619,978,True,
+ListPlaylistMusic,2039.2885000037495,713,True,
+ListMusic,2043.3994000050006,260651,True,
+ListUserPlaylists,2043.4313000005204,35,True,
+ListMusicPlaylists,2039.8891000077128,551,True,
+ListPlaylistMusic,2039.7361000068486,876,True,
+ListMusicPlaylists,2039.6195000066655,979,True,
+ListMusicPlaylists,2039.432499994291,36,True,
+ListPlaylistMusic,2039.2628999979934,870,True,
+ListMusic,2042.6527999952668,260651,True,
+ListUserPlaylists,2042.5468000030378,196,True,
+ListPlaylistMusic,2042.2879999969155,1023,True,
+ListUser,2042.7839999902062,37810,True,
+ListMusicPlaylists,2042.6910999958636,966,True,
+ListUser,2043.0830999976024,37810,True,
+ListMusicPlaylists,2042.9861000011442,997,True,
+ListMusic,2046.0394000110682,260651,True,
+ListPlaylistMusic,2045.9765999985393,601,True,
+ListUserPlaylists,2045.7845000055386,564,True,
+ListMusic,2048.3708000101615,260651,True,
+ListMusic,2050.9544999949867,260651,True,
+ListMusic,2053.568699993775,260651,True,
+ListMusic,2056.522099999711,260651,True,
+ListMusic,2060.986500000581,260651,True,
+ListMusicPlaylists,2060.98120000388,729,True,
+ListPlaylistMusic,2060.881099998369,865,True,
+ListUserPlaylists,2060.763900008169,510,True,
+ListMusicPlaylists,2060.657000009087,1233,True,
+ListMusicPlaylists,2060.5343999923207,422,True,
+ListPlaylistMusic,2060.4163000098197,803,True,
+ListUserPlaylists,2060.2840000065044,346,True,
+ListUser,2060.672699997667,37810,True,
+ListPlaylistMusic,2060.553199989954,400,True,
+ListMusic,2063.2967999990797,260651,True,
+ListMusicPlaylists,2063.2382000039797,978,True,
+ListUser,2063.6681000032695,37810,True,
+ListMusic,2055.6289000087418,260651,True,
+ListMusic,2144.659199999296,260651,True,
+ListPlaylistMusic,2039.0265000023646,295,True,
+ListUser,2039.8209999984829,37810,True,
+ListPlaylistMusic,2039.701999994577,404,True,
+ListPlaylistMusic,2039.5854999951553,1077,True,
+ListMusicPlaylists,2039.51469999447,1094,True,
+ListUserPlaylists,2039.4284000067273,295,True,
+ListUser,2039.9443999922369,37810,True,
+ListUserPlaylists,2039.8786000005202,296,True,
+ListPlaylistMusic,2039.7107000026153,295,True,
+ListUser,2040.1642000069842,37810,True,
+ListPlaylistMusic,2035.5043000017758,918,True,
+ListUser,2035.87300000072,37810,True,
+ListPlaylistMusic,2035.75580001052,817,True,
+ListUser,2036.3770999974804,37810,True,
+ListMusic,2040.85259999556,260651,True,
+ListUserPlaylists,2040.8154000033392,141,True,
+ListPlaylistMusic,2040.6985000008717,296,True,
+ListMusicPlaylists,2038.4470999997575,542,True,
+ListPlaylistMusic,2037.8938000067137,870,True,
+ListUserPlaylists,2033.2091999880504,35,True,
+ListMusic,2037.0511999935843,260651,True,
+ListPlaylistMusic,2036.7754999897443,972,True,
+ListUserPlaylists,2036.6345000074944,508,True,
+ListMusicPlaylists,2036.4831000042614,543,True,
+ListMusicPlaylists,2036.3168999901973,946,True,
+ListUser,2037.3347999993712,37810,True,
+ListUserPlaylists,2037.1796999970684,233,True,
+ListUserPlaylists,2037.065700002131,216,True,
+ListMusic,2040.259099987452,260651,True,
+ListPlaylistMusic,2037.5605000008363,554,True,
+ListUser,2037.9768999991938,37810,True,
+ListMusic,2041.2976999941748,260651,True,
+ListMusicPlaylists,2041.272000002209,547,True,
+ListPlaylistMusic,2041.116200009128,655,True,
+ListUser,2040.2582000097027,37810,True,
+ListUser,2040.469999992638,37810,True,
+ListUser,2040.7881999999518,37810,True,
+ListUserPlaylists,2040.6628000055207,35,True,
+ListPlaylistMusic,2040.5471999984002,652,True,
+ListUserPlaylists,2040.4576000000816,216,True,
+ListMusic,2042.1552000043448,260651,True,
+ListPlaylistMusic,2036.7072000080952,1022,True,
+ListUserPlaylists,2153.353000001516,35,True,
+ListUserPlaylists,2153.0239999992773,544,True,
+ListMusicPlaylists,2152.9114000004483,684,True,
+ListUserPlaylists,2152.8232999989996,134,True,
+ListUser,2150.8710000052815,37810,True,
+ListUser,2151.515899997321,37810,True,
+ListUser,2153.069299994968,37810,True,
+ListMusic,2200.575700000627,260651,True,
+ListUser,2201.269599987427,37810,True,
+ListUser,2200.0818000087747,37810,True,
+ListMusic,2203.718499993556,260651,True,
+ListMusic,2206.9563000113703,260651,True,
+ListUserPlaylists,2213.125800000853,166,True,
+ListUser,2213.717299993732,37810,True,
+ListPlaylistMusic,2213.6316999967676,766,True,
+ListUser,2214.2855999991298,37810,True,
+ListPlaylistMusic,2212.208800003282,1079,True,
+ListMusicPlaylists,2212.083200007328,869,True,
+ListUser,2212.649799999781,37810,True,
+ListMusic,2216.425299993716,260651,True,
+ListMusic,2221.5088000084506,260651,True,
+ListMusic,2223.7286000017775,260651,True,
+ListMusic,2227.3426999890944,260651,True,
+ListPlaylistMusic,2223.747700001695,664,True,
+ListUserPlaylists,2223.6104999901727,559,True,
+ListUser,2224.1618999978527,37810,True,
+ListUser,2213.386699993862,37810,True,
+ListUser,2213.3858000015607,37810,True,
+ListMusicPlaylists,2213.1801000068663,657,True,
+ListPlaylistMusic,2213.0125999974553,971,True,
+ListUserPlaylists,2211.4385000022594,174,True,
+ListMusic,2215.9299999912037,260651,True,
+ListUser,2216.586099995766,37810,True,
+ListPlaylistMusic,2216.490299993893,712,True,
+ListMusic,2220.236000008299,260651,True,
+ListMusicPlaylists,2220.137500000419,36,True,
+ListMusicPlaylists,2220.0368999911007,891,True,
+ListUser,2220.5365000118036,37810,True,
+ListMusicPlaylists,2218.1331000028877,737,True,
+ListMusicPlaylists,2217.892800006666,333,True,
+ListUser,2218.049000002793,37810,True,
+ListPlaylistMusic,2217.8723999968497,293,True,
+ListUserPlaylists,2216.0257999930764,35,True,
+ListMusicPlaylists,2213.31310000096,699,True,
+ListMusicPlaylists,2212.735999986762,183,True,
+ListUserPlaylists,2691.864699998405,299,True,
+ListPlaylistMusic,2693.2577999978093,297,True,
+ListMusic,2683.997599990107,260651,True,
+ListMusic,2699.821099988185,260651,True,
+ListUserPlaylists,2699.621699997806,322,True,
+ListMusic,2702.91300000099,260651,True,
+ListUser,2703.416999996989,37810,True,
+ListMusic,2706.5445000043837,260651,True,
+ListMusicPlaylists,2706.535100005567,502,True,
+ListUser,2707.0830000011483,37810,True,
+ListMusic,2710.0918000069214,260651,True,
+ListMusicPlaylists,2709.9843000032706,318,True,
+ListUser,2710.460400005104,37810,True,
+ListMusicPlaylists,2710.0884999963455,1034,True,
+ListMusic,2713.1402999948477,260651,True,
+ListMusicPlaylists,2713.077599997632,914,True,
+ListMusicPlaylists,2712.9724999977043,845,True,
+ListMusicPlaylists,2712.869099996169,1179,True,
+ListMusicPlaylists,2712.772299986682,1103,True,
+ListUser,2713.187300003483,37810,True,
+ListUser,2713.5775000060676,37810,True,
+ListPlaylistMusic,2713.4697000001324,613,True,
+ListUserPlaylists,2713.342200004263,35,True,
+ListMusicPlaylists,2713.2159999891883,435,True,
+ListMusic,2715.809999994235,260651,True,
+ListMusic,2718.4399999969173,260651,True,
+ListUserPlaylists,2718.3118000102695,418,True,
+ListUserPlaylists,2708.079900010489,165,True,
+ListMusic,2710.3698999999324,260651,True,
+ListMusicPlaylists,2710.181399990688,627,True,
+ListMusicPlaylists,2710.0095999921905,148,True,
+ListMusicPlaylists,2709.8807000002125,941,True,
+ListPlaylistMusic,2709.7728999942774,967,True,
+ListMusicPlaylists,2709.6757000108482,903,True,
+ListUserPlaylists,2709.392699995078,291,True,
+ListMusic,2711.8822000047658,260651,True,
+ListMusic,2714.406799990684,260651,True,
+ListUserPlaylists,2714.3345000076806,35,True,
+ListPlaylistMusic,2714.227499993285,764,True,
+ListPlaylistMusic,2714.049400005024,1079,True,
+ListPlaylistMusic,2713.906799996039,915,True,
+ListMusic,2716.3778000103775,260651,True,
+ListPlaylistMusic,2716.2297000031685,763,True,
+ListMusicPlaylists,2716.113000002224,1014,True,
+ListUser,2716.544499999145,37810,True,
+ListUserPlaylists,2263.8761999987764,371,True,
+ListPlaylistMusic,2249.8454000015045,971,True,
+ListMusicPlaylists,2249.202199993306,401,True,
+ListPlaylistMusic,2249.000199997681,823,True,
+ListPlaylistMusic,2248.877399993944,608,True,
+ListPlaylistMusic,2248.5542000067653,608,True,
+ListPlaylistMusic,2248.3651999937138,451,True,
+ListMusicPlaylists,2251.3126999983797,1160,True,
+ListPlaylistMusic,2206.9869999977527,711,True,
+ListUserPlaylists,2206.5846999903442,246,True,
+ListPlaylistMusic,2206.418100002338,923,True,
+ListUserPlaylists,2192.019699999946,538,True,
+ListUser,2192.706999994698,37810,True,
+ListMusicPlaylists,2192.451200011419,973,True,
+ListPlaylistMusic,2192.0833999902243,503,True,
+ListPlaylistMusic,2191.9522999960463,709,True,
+ListMusicPlaylists,2191.8533999996725,341,True,
+ListUserPlaylists,2191.7478000104893,429,True,
+ListUser,2192.3537999973632,37810,True,
+ListUserPlaylists,2188.8639999961015,35,True,
+ListMusicPlaylists,2188.735200004885,627,True,
+ListPlaylistMusic,2180.5561000073794,1037,True,
+ListUserPlaylists,2180.3644000028726,536,True,
+ListUser,2163.9267999998992,37810,True,
+ListUserPlaylists,2163.2224999921164,145,True,
+ListMusic,2167.7257000119425,260651,True,
+ListMusic,2177.2459000058006,260651,True,
+ListUserPlaylists,2177.2152000048663,452,True,
+ListUserPlaylists,2177.1115999872563,241,True,
+ListUser,2177.7860000001965,37810,True,
+ListMusicPlaylists,2177.691600008984,767,True,
+ListMusic,2180.163100012578,260651,True,
+ListUserPlaylists,2180.090299996664,379,True,
+ListMusicPlaylists,2179.976200000965,713,True,
+ListMusicPlaylists,2179.818799995701,136,True,
+ListPlaylistMusic,2179.6788000065135,454,True,
+ListMusic,2184.202999997069,260651,True,
+ListPlaylistMusic,2184.15559999994,919,True,
+ListPlaylistMusic,2184.0005999983987,1077,True,
+ListMusic,2187.916099996073,260651,True,
+ListUser,2189.1482999926666,37810,True,
+ListPlaylistMusic,2189.153700004681,813,True,
+ListMusic,2192.854699998861,260651,True,
+ListPlaylistMusic,2192.7127999952063,562,True,
+ListUserPlaylists,2192.531399996369,545,True,
+ListUser,2192.7684000111185,37810,True,
+ListUser,2192.9134000092745,37810,True,
+ListUserPlaylists,1974.3327999894973,181,True,
+ListUser,1964.6980999968946,37810,True,
+ListMusicPlaylists,1963.6356000119122,1263,True,
+ListUserPlaylists,1963.4682000032626,508,True,
+ListMusicPlaylists,1947.9811999917729,619,True,
+ListMusicPlaylists,1947.823900001822,479,True,
+ListMusicPlaylists,1947.8020999958972,691,True,
+ListUserPlaylists,1938.226999991457,174,True,
+ListMusicPlaylists,1937.8949999954784,1300,True,
+ListPlaylistMusic,1945.509299999685,865,True,
+ListMusic,1948.8530999951763,260651,True,
+ListUser,1945.1676000026055,37810,True,
+ListPlaylistMusic,1945.0961999973515,291,True,
+ListUserPlaylists,1945.0211000075797,35,True,
+ListPlaylistMusic,1944.9734000081662,967,True,
+ListMusicPlaylists,1944.8890000057872,538,True,
+ListUserPlaylists,1944.7061999962898,181,True,
+ListUserPlaylists,1943.6256000044523,150,True,
+ListUser,1944.00499999756,37810,True,
+ListMusic,1947.8493000060553,260651,True,
+ListPlaylistMusic,1947.8658999869367,401,True,
+ListMusicPlaylists,1947.8072000056272,538,True,
+ListMusic,1951.4747999928659,260651,True,
+ListUser,1952.2514999989653,37810,True,
+ListUserPlaylists,1952.2635999892373,386,True,
+ListUser,1949.7483000013744,37810,True,
+ListUserPlaylists,1949.6663000027183,35,True,
+ListMusic,1954.5654999965336,260651,True,
+ListPlaylistMusic,1954.8566000012215,551,True,
+ListPlaylistMusic,1954.8523999983445,554,True,
+ListUser,1955.5466000019806,37810,True,
+ListUser,1956.0749999945983,37810,True,
+ListMusic,1961.4000000001397,260651,True,
+ListUserPlaylists,1961.5723000024445,425,True,
+ListPlaylistMusic,1961.5270999929635,812,True,
+ListUser,1962.0564000069862,37810,True,
+ListUserPlaylists,1958.9206999953603,35,True,
+ListMusic,1961.5144999988843,260651,True,
+ListMusicPlaylists,1961.4606999966782,598,True,
+ListUserPlaylists,1961.398100000224,270,True,
+ListMusicPlaylists,1961.3905000005616,893,True,
+ListMusic,1965.7600000064122,260651,True,
+ListPlaylistMusic,1963.9929000113625,661,True,
+ListMusicPlaylists,1963.818000003812,640,True,
+ListUserPlaylists,1963.6639999953331,397,True,
+ListMusicPlaylists,1963.795300005586,435,True,
+ListUserPlaylists,2050.533400004497,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2070.6982999981847,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2068.414900000789,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2115.349800005788,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2069.024199998239,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2075.7201999949757,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2071.404699992854,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2071.505400002934,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2077.5163999933284,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2917.3168999986956,696,True,
+ListUser,2921.6242999973474,37810,True,
+ListPlaylistMusic,2921.563199997763,448,True,
+ListMusic,2925.8088000060525,260651,True,
+ListPlaylistMusic,2935.436200001277,974,True,
+ListUserPlaylists,2935.3192999988096,382,True,
+ListMusic,2940.761999998358,260651,True,
+ListUserPlaylists,2937.967399993795,929,True,
+ListPlaylistMusic,2937.8867999912472,664,True,
+ListMusicPlaylists,2937.5711000029696,848,True,
+ListMusicPlaylists,2937.469800002873,926,True,
+ListPlaylistMusic,2937.354599998798,449,True,
+ListMusic,2940.9633000032045,260651,True,
+ListMusicPlaylists,2940.9244999988005,722,True,
+ListUserPlaylists,2940.8370000019204,286,True,
+ListUser,2941.6495000041323,37810,True,
+ListPlaylistMusic,2938.337200001115,555,True,
+ListMusic,2942.036899999948,260651,True,
+ListMusicPlaylists,2941.9153000053484,650,True,
+ListUser,2942.5403000059305,37810,True,
+ListMusic,2946.462399995653,260651,True,
+ListPlaylistMusic,2946.4216999913333,975,True,
+ListUser,2947.0056999998633,37810,True,
+ListMusicPlaylists,2944.8665999952937,550,True,
+ListMusicPlaylists,2933.705800009193,613,True,
+ListPlaylistMusic,2933.3458000037353,349,True,
+ListPlaylistMusic,2933.146700001089,294,True,
+ListPlaylistMusic,2933.0208000028506,1029,True,
+ListUser,2933.596700007911,37810,True,
+ListPlaylistMusic,2932.2130999935325,1075,True,
+ListPlaylistMusic,2932.1366000076523,765,True,
+ListMusic,2936.274100007722,260651,True,
+ListMusic,2938.681899991934,260651,True,
+ListUser,2939.333999995142,37810,True,
+ListUserPlaylists,2938.161800004309,35,True,
+ListUser,2938.3563000010327,37810,True,
+ListMusic,2941.506599992863,260651,True,
+ListUserPlaylists,2931.19749998732,286,True,
+ListMusic,2933.9180999959353,260651,True,
+ListUser,2934.345600006054,37810,True,
+ListUserPlaylists,2934.1945000051055,150,True,
+ListMusic,2937.0960999949602,260651,True,
+ListUserPlaylists,2937.018500000704,300,True,
+ListUserPlaylists,2936.845500007621,35,True,
+ListPlaylistMusic,2936.763899997459,865,True,
+ListMusic,2979.1216000012355,260651,True,
+ListMusic,2980.51100000157,260651,True,
+ListPlaylistMusic,2041.634699999122,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2045.2779000042938,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2046.9563000078779,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2048.0228000087664,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2046.3057000015397,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2063.7396999954944,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2062.3021999927005,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2063.750199988135,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2064.684999990277,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,3221.1673999991035,260651,True,
+ListMusicPlaylists,3230.0090000062482,1362,True,
+ListUserPlaylists,3229.806799994549,35,True,
+ListPlaylistMusic,3229.6919000073103,701,True,
+ListPlaylistMusic,3229.6175999945262,716,True,
+ListUser,3230.4109999968205,37810,True,
+ListUser,3231.011399999261,37810,True,
+ListMusic,3235.6318999954965,260651,True,
+ListMusic,3238.839800003916,260651,True,
+ListUser,3234.946199998376,37810,True,
+ListUserPlaylists,3226.4932000107365,270,True,
+ListMusicPlaylists,3226.3382999954047,837,True,
+ListMusic,3229.7667999955593,260651,True,
+ListUserPlaylists,3229.666300001554,291,True,
+ListMusicPlaylists,3229.5488999952795,737,True,
+ListUser,3229.766100004781,37810,True,
+ListMusic,3232.1052000042982,260651,True,
+ListUser,3232.8717000054894,37810,True,
+ListMusicPlaylists,3232.836299997871,291,True,
+ListUserPlaylists,3229.91130000446,393,True,
+ListUser,3230.030499995337,37810,True,
+ListMusicPlaylists,3229.855300000054,712,True,
+ListMusicPlaylists,3228.7305999925593,969,True,
+ListUser,3228.893400009838,37810,True,
+ListMusicPlaylists,3228.573900007177,633,True,
+ListMusicPlaylists,3227.530200005276,816,True,
+ListUser,3227.715300003183,37810,True,
+ListPlaylistMusic,3219.9458999966737,455,True,
+ListMusicPlaylists,3219.5567000017036,174,True,
+ListMusicPlaylists,3219.361099996604,952,True,
+ListMusic,3260.8520000067074,260651,True,
+ListMusic,3264.5552000030875,260651,True,
+ListPlaylistMusic,3261.355000009644,551,True,
+ListMusic,3264.8741000011796,260651,True,
+ListUserPlaylists,3264.7677000059048,35,True,
+ListMusic,3267.0662000018638,260651,True,
+ListUser,3267.8016999998363,37810,True,
+ListUser,3258.686699991813,37810,True,
+ListUserPlaylists,3258.012099991902,172,True,
+ListMusic,3259.786599999643,260651,True,
+ListUser,3259.9926000111736,37810,True,
+ListUser,3260.2659999975003,37810,True,
+ListUserPlaylists,3260.1576000015484,420,True,
+ListMusicPlaylists,3260.0418999936664,874,True,
+ListUser,3260.5093000020133,37810,True,
+ListMusic,3264.1873999964446,260651,True,
+ListUser,2060.001400008332,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2041.0646999953315,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2042.9804000013974,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2041.1363999883179,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2585.0692999956664,260651,True,
+ListMusicPlaylists,2592.5565999932587,539,True,
+ListUser,2593.3024999976624,37810,True,
+ListUserPlaylists,2593.1989999953657,640,True,
+ListUser,2579.582800011849,37810,True,
+ListUser,2580.0180999940494,37810,True,
+ListUserPlaylists,2579.922600009013,158,True,
+ListUserPlaylists,2579.8260000010487,128,True,
+ListMusicPlaylists,2579.730700002983,359,True,
+ListUserPlaylists,2579.648699989775,498,True,
+ListUser,2579.9553000106243,37810,True,
+ListUserPlaylists,2579.9021999991965,166,True,
+ListUserPlaylists,2577.2086000069976,120,True,
+ListPlaylistMusic,2577.1126999898115,869,True,
+ListMusicPlaylists,2577.0536000054562,894,True,
+ListMusicPlaylists,2576.9942999904742,583,True,
+ListMusic,2582.6438999938546,260651,True,
+ListUser,2572.2162000020035,37810,True,
+ListUser,2572.2520999988774,37810,True,
+ListPlaylistMusic,2571.9639000017196,447,True,
+ListUser,2572.3223999957554,37810,True,
+ListUser,2572.7023999934318,37810,True,
+ListMusic,2577.9191000037827,260651,True,
+ListUserPlaylists,2577.946699995664,425,True,
+ListUserPlaylists,2577.8701000090223,425,True,
+ListMusic,2582.3909000027925,260651,True,
+ListMusicPlaylists,2582.456499992986,279,True,
+ListMusic,2586.057000007713,260651,True,
+ListUserPlaylists,2586.067299998831,35,True,
+ListMusicPlaylists,2586.0083000006853,713,True,
+ListUser,2586.316300003091,37810,True,
+ListUser,2583.363300000201,37810,True,
+ListMusicPlaylists,2583.181299996795,655,True,
+ListUserPlaylists,2582.232600005227,408,True,
+ListUser,2582.3841000092216,37810,True,
+ListMusic,2585.0652000081027,260651,True,
+ListUser,2578.5039000038523,37810,True,
+ListPlaylistMusic,2578.1423000007635,1021,True,
+ListPlaylistMusic,2577.9141999955755,815,True,
+ListMusicPlaylists,2577.691500002402,688,True,
+ListUserPlaylists,2577.5123999919742,482,True,
+ListMusicPlaylists,2575.429400007124,452,True,
+ListUser,2575.2914999902714,37810,True,
+ListMusic,2577.0676999964053,260651,True,
+ListUserPlaylists,2576.974399999017,35,True,
+ListUserPlaylists,2566.09040001058,166,True,
+ListPlaylistMusic,2565.7486999989487,348,True,
+ListPlaylistMusic,2081.9890999991912,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2094.4655000057537,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2081.88749999681,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2083.483599999454,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2082.9467000003206,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2385.9468000009656,472,True,
+ListMusic,2376.46310000855,260651,True,
+ListUser,2376.7980999982683,37810,True,
+ListUser,2386.4592000027187,37810,True,
+ListUser,2387.537999995402,37810,True,
+ListPlaylistMusic,2387.444799998775,924,True,
+ListUserPlaylists,2387.3392999958014,437,True,
+ListMusic,2390.266699992935,260651,True,
+ListUser,2390.7170000020415,37810,True,
+ListMusic,2394.540799999959,260651,True,
+ListMusicPlaylists,2394.429499996477,703,True,
+ListUserPlaylists,2394.3070999957854,298,True,
+ListUserPlaylists,2390.595499993651,168,True,
+ListMusicPlaylists,2390.3570999973454,873,True,
+ListMusic,2392.5062000053003,260651,True,
+ListPlaylistMusic,2392.4578000005567,1074,True,
+ListPlaylistMusic,2392.3819000046933,505,True,
+ListPlaylistMusic,2392.302699998254,915,True,
+ListUser,2392.595099998289,37810,True,
+ListMusicPlaylists,2392.5850999949034,1061,True,
+ListMusicPlaylists,2392.57070000167,1187,True,
+ListPlaylistMusic,2392.5253999914275,299,True,
+ListMusic,2395.183899992844,260651,True,
+ListUserPlaylists,2395.1356999896234,558,True,
+ListUser,2395.369700010633,37810,True,
+ListUserPlaylists,2395.299399999203,373,True,
+ListUser,2395.5882000009296,37810,True,
+ListUser,2395.858200005023,37810,True,
+ListMusic,2397.565299994312,260651,True,
+ListUser,2398.7169999891194,37810,True,
+ListPlaylistMusic,2356.984800004284,663,True,
+ListUserPlaylists,2356.2277000019094,292,True,
+ListUserPlaylists,2356.0391000064556,379,True,
+ListPlaylistMusic,2346.186199996737,347,True,
+ListMusic,2347.8562999953283,260651,True,
+ListPlaylistMusic,2347.763699988718,504,True,
+ListPlaylistMusic,2347.673100011889,399,True,
+ListMusicPlaylists,2347.5891999987653,852,True,
+ListUser,2347.8496999887284,37810,True,
+ListUserPlaylists,2346.395200002007,188,True,
+ListMusic,2348.1183999974746,260651,True,
+ListUserPlaylists,2348.0483000021195,302,True,
+ListMusic,2350.1670000114245,260651,True,
+ListUser,2350.8224000106566,37810,True,
+ListMusicPlaylists,2350.816299993312,259,True,
+ListUserPlaylists,2348.042500001611,174,True,
+ListMusicPlaylists,2022.5420000060694,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2021.6687999927672,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2023.9827999903355,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2025.6214999972144,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2017.0817999896826,37810,True,
+ListPlaylistMusic,2005.9894000005443,922,True,
+ListUserPlaylists,2005.5976000003284,371,True,
+ListUser,2006.0718999884557,37810,True,
+ListMusicPlaylists,2005.8714000042528,393,True,
+ListMusicPlaylists,2003.9465000008931,1724,True,
+ListMusicPlaylists,2003.756500009331,934,True,
+ListPlaylistMusic,2003.5727999929804,450,True,
+ListUserPlaylists,2003.4122999932151,184,True,
+ListUser,2003.8667999906465,37810,True,
+ListPlaylistMusic,2003.7287000013748,765,True,
+ListMusicPlaylists,2003.5470000002533,545,True,
+ListMusicPlaylists,2003.4378999989713,704,True,
+ListUser,2003.9442999986932,37810,True,
+ListMusic,2008.9238999935333,260651,True,
+ListMusicPlaylists,2008.8949000055436,660,True,
+ListUser,2009.3537000066135,37810,True,
+ListMusicPlaylists,2009.281300008297,474,True,
+ListPlaylistMusic,2009.2153000005055,507,True,
+ListMusic,2012.5753000029363,260651,True,
+ListMusicPlaylists,2012.5299000064842,277,True,
+ListMusicPlaylists,2015.5660000018543,1183,True,
+ListPlaylistMusic,2009.1408000007505,1082,True,
+ListMusic,2011.075800008257,260651,True,
+ListMusicPlaylists,2011.2090000038734,438,True,
+ListMusicPlaylists,2011.1332000087714,577,True,
+ListUser,2011.6210999985924,37810,True,
+ListMusicPlaylists,2010.2002000057837,825,True,
+ListPlaylistMusic,2010.051499994006,346,True,
+ListUser,2010.2371999964816,37810,True,
+ListMusicPlaylists,2009.9543999967864,676,True,
+ListUserPlaylists,2009.7622000030242,507,True,
+ListPlaylistMusic,2009.5722999976715,1076,True,
+ListUserPlaylists,2009.2104000068503,162,True,
+ListPlaylistMusic,2009.0403000067454,452,True,
+ListMusicPlaylists,2006.3408999994863,1020,True,
+ListUserPlaylists,2006.1516999994637,532,True,
+ListUser,2006.3766999955988,37810,True,
+ListUserPlaylists,2006.2540999933844,134,True,
+ListPlaylistMusic,2006.1130999965826,821,True,
+ListPlaylistMusic,2005.9742000012193,600,True,
+ListUserPlaylists,2005.8367000019643,299,True,
+ListPlaylistMusic,2005.7016000064323,971,True,
+ListMusicPlaylists,2003.0931999936001,552,True,
+ListMusic,2005.7524000003468,260651,True,
+ListMusic,2008.2815000059782,260651,True,
+ListUserPlaylists,2007.3443000001134,276,True,
+ListMusic,2014.5220999984303,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2014.2017000034684,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2015.2933999925153,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2014.8232000065036,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2014.2971000022953,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,1711.4065999921877,549,True,
+ListPlaylistMusic,1712.7540000074077,451,True,
+ListPlaylistMusic,1711.7579000041587,455,True,
+ListMusic,1699.5719999977155,260651,True,
+ListUserPlaylists,1705.6628999998793,174,True,
+ListMusic,1754.745099999127,260651,True,
+ListMusicPlaylists,1754.9885000044014,797,True,
+ListPlaylistMusic,1755.1898999954574,603,True,
+ListPlaylistMusic,1755.2789000037592,606,True,
+ListUserPlaylists,1753.0717000045115,35,True,
+ListPlaylistMusic,1752.9696999990847,449,True,
+ListUserPlaylists,1752.8753999940818,257,True,
+ListMusicPlaylists,1752.7837999950862,188,True,
+ListMusic,1756.4320999954361,260651,True,
+ListUserPlaylists,1756.315300008282,150,True,
+ListUserPlaylists,1756.1843000003137,154,True,
+ListUserPlaylists,1756.053699995391,406,True,
+ListMusic,1758.5790000011912,260651,True,
+ListPlaylistMusic,1755.5111999972723,768,True,
+ListUser,1755.8627000107663,37810,True,
+ListPlaylistMusic,1755.7606999907875,919,True,
+ListUser,1755.7915999932447,37810,True,
+ListPlaylistMusic,1755.6753999961074,1026,True,
+ListMusicPlaylists,1755.548400004045,399,True,
+ListMusic,1758.316300009028,260651,True,
+ListMusic,1761.7433000123128,260651,True,
+ListUserPlaylists,1761.6777999937767,300,True,
+ListUser,1762.233200002811,37810,True,
+ListMusicPlaylists,1759.1889000032097,791,True,
+ListPlaylistMusic,1759.0138999948977,554,True,
+ListUser,1759.5081000035862,37810,True,
+ListPlaylistMusic,1759.3804000061937,554,True,
+ListMusicPlaylists,1759.1832000034628,425,True,
+ListUserPlaylists,1759.043300000485,35,True,
+ListUser,1757.8193000081228,37810,True,
+ListUserPlaylists,1757.6599000021815,158,True,
+ListMusicPlaylists,1757.5383999937912,787,True,
+ListUserPlaylists,1757.416300009936,153,True,
+ListMusic,1761.9696999900043,260651,True,
+ListUser,1762.5532999954885,37810,True,
+ListUserPlaylists,1762.4693999969168,442,True,
+ListMusicPlaylists,1762.3754999949597,849,True,
+ListMusicPlaylists,1760.0042999983998,338,True,
+ListUserPlaylists,1759.802700005821,401,True,
+ListPlaylistMusic,1759.663000004366,402,True,
+ListUser,1760.1437999983318,37810,True,
+ListMusic,2032.3386999953073,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2047.0280000008643,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2048.406399990199,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2049.1832999978215,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2035.1542000134941,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2050.0680999975884,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2050.9213999903295,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2051.473800005624,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2052.2013000008883,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2509.3635999946855,159,True,
+ListMusic,2515.927099986584,260651,True,
+ListMusic,2520.0496000034036,260651,True,
+ListMusicPlaylists,2519.9923000036506,648,True,
+ListUserPlaylists,2519.8296000016853,888,True,
+ListMusic,2533.59079999791,260651,True,
+ListMusicPlaylists,2533.6312999861548,435,True,
+ListMusicPlaylists,2533.194399991771,985,True,
+ListMusic,2534.9698000063654,260651,True,
+ListMusic,2537.129099990125,260651,True,
+ListMusic,2539.081699986127,260651,True,
+ListMusic,2541.7598000058206,260651,True,
+ListUser,2542.2580000013113,37810,True,
+ListUserPlaylists,2542.211700012558,448,True,
+ListUser,2537.077600005432,37810,True,
+ListMusic,2542.00889999629,260651,True,
+ListPlaylistMusic,2541.9740000070306,1023,True,
+ListPlaylistMusic,2541.873800000758,1075,True,
+ListUserPlaylists,2541.7653000040445,522,True,
+ListUser,2542.2515999962343,37810,True,
+ListUserPlaylists,2541.839199999231,35,True,
+ListMusic,2541.589500004193,260651,True,
+ListUserPlaylists,2541.496999998344,149,True,
+ListMusicPlaylists,2541.4205999986734,697,True,
+ListUser,2541.902500001015,37810,True,
+ListMusic,2544.646599999396,260651,True,
+ListPlaylistMusic,2544.521599993459,506,True,
+ListPlaylistMusic,2544.4478999997955,447,True,
+ListMusic,2547.321699996246,260651,True,
+ListUserPlaylists,2547.1636000002036,278,True,
+ListMusic,2550.0451999978395,260651,True,
+ListPlaylistMusic,2549.9397999956273,865,True,
+ListUserPlaylists,2549.8254999984056,35,True,
+ListUser,2550.1340000046184,37810,True,
+ListMusicPlaylists,2550.017099987599,841,True,
+ListUserPlaylists,2549.889300003997,380,True,
+ListMusicPlaylists,2549.7693000070285,916,True,
+ListPlaylistMusic,2549.6371000044746,763,True,
+ListMusic,2552.7924000052735,260651,True,
+ListUserPlaylists,2552.7606999967247,35,True,
+ListMusicPlaylists,2552.707900002133,678,True,
+ListUser,2553.2844999979716,37810,True,
+ListMusicPlaylists,2553.2460999966133,500,True,
+ListUser,2553.757999994559,37810,True,
+ListPlaylistMusic,2547.5784999871394,965,True,
+ListUserPlaylists,2547.472700010985,231,True,
+ListMusic,2551.9361999904504,260651,True,
+ListUser,2678.8948999892455,37810,True,
+ListUserPlaylists,2680.511500002467,134,True,
+ListUserPlaylists,2680.256700012251,154,True,
+ListUserPlaylists,2679.934500003583,174,True,
+ListMusic,2686.7222000000766,260651,True,
+ListUserPlaylists,2625.057299999753,168,True,
+ListUser,2625.4635999939637,37810,True,
+ListMusicPlaylists,2625.2177999995183,297,True,
+ListUserPlaylists,2624.077699991176,319,True,
+ListMusicPlaylists,2623.877199992421,127,True,
+ListMusic,2627.358500001719,260651,True,
+ListPlaylistMusic,2627.2151000011945,666,True,
+ListMusic,2638.2814000098733,260651,True,
+ListPlaylistMusic,2638.2202000095276,865,True,
+ListUser,2638.7230999971507,37810,True,
+ListPlaylistMusic,2638.5725000000093,920,True,
+ListUser,2639.087399991695,37810,True,
+ListMusicPlaylists,2638.971099993796,720,True,
+ListUserPlaylists,2638.8003999891225,299,True,
+ListPlaylistMusic,2638.6617999960436,815,True,
+ListMusic,2641.985599999316,260651,True,
+ListMusic,2645.1333000004524,260651,True,
+ListUserPlaylists,2645.0890000123763,135,True,
+ListMusic,2646.8318999977782,260651,True,
+ListPlaylistMusic,2646.7759999941336,294,True,
+ListPlaylistMusic,2640.2483000128996,815,True,
+ListPlaylistMusic,2640.0066999922274,296,True,
+ListPlaylistMusic,2639.841100011836,451,True,
+ListPlaylistMusic,2639.684199995827,398,True,
+ListUser,2639.961199995014,37810,True,
+ListMusicPlaylists,2639.8722999874735,657,True,
+ListMusic,2643.2430999993812,260651,True,
+ListUser,2643.7526999943657,37810,True,
+ListMusicPlaylists,2643.607099991641,851,True,
+ListUserPlaylists,2643.238399992697,35,True,
+ListPlaylistMusic,2643.066100004944,764,True,
+ListMusicPlaylists,2642.903899992234,761,True,
+ListPlaylistMusic,2642.7097999985563,347,True,
+ListPlaylistMusic,2642.525299990666,872,True,
+ListMusic,2645.988300006138,260651,True,
+ListMusic,2649.0387999947416,260651,True,
+ListUserPlaylists,2648.8468000025023,290,True,
+ListUser,2649.3319000001065,37810,True,
+ListPlaylistMusic,2649.2081999895163,712,True,
+ListUser,2649.6931000001496,37810,True,
+ListUserPlaylists,2649.5639000058873,132,True,
+ListUserPlaylists,2023.707000000286,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2022.2838000045158,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2022.3204000067199,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2025.5113000021083,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2021.2579000071855,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2020.5455999966944,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2021.7510999937076,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2021.547099997406,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2021.410699991975,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,3007.0177000015974,762,True,
+ListUserPlaylists,3008.200399999623,629,True,
+ListMusicPlaylists,3005.365699995309,1194,True,
+ListPlaylistMusic,3005.337900001905,349,True,
+ListMusic,3008.726200001547,260651,True,
+ListUser,2997.4886999989394,37810,True,
+ListUserPlaylists,3007.2873000026448,397,True,
+ListMusic,3010.3573000087636,260651,True,
+ListUser,3007.058099989081,37810,True,
+ListMusic,3009.2087000084575,260651,True,
+ListUser,2999.2438000044785,37810,True,
+ListUserPlaylists,2998.8830000074813,398,True,
+ListPlaylistMusic,2998.677100011264,296,True,
+ListPlaylistMusic,2998.355600007926,446,True,
+ListPlaylistMusic,2998.225300005288,346,True,
+ListMusic,2999.832500005141,260651,True,
+ListMusic,3001.4100999978837,260651,True,
+ListMusic,3001.8106999923475,260651,True,
+ListUserPlaylists,3001.761699997587,119,True,
+ListPlaylistMusic,3001.6597999929218,970,True,
+ListPlaylistMusic,3000.7247000030475,977,True,
+ListUser,3001.2732000031974,37810,True,
+ListPlaylistMusic,3001.2157000019215,819,True,
+ListMusic,3004.4037999905413,260651,True,
+ListPlaylistMusic,2994.0771000110544,553,True,
+ListMusic,2996.9970999954967,260651,True,
+ListUser,2997.51090000791,37810,True,
+ListUser,2998.087800006033,37810,True,
+ListUser,2998.651300003985,37810,True,
+ListUserPlaylists,2998.5359999991488,292,True,
+ListMusicPlaylists,2998.443500007852,408,True,
+ListUser,2999.0095000102883,37810,True,
+ListMusic,3002.7502000011737,260651,True,
+ListMusic,3005.8317000075476,260651,True,
+ListUserPlaylists,3005.693400002201,152,True,
+ListPlaylistMusic,3005.591299996013,976,True,
+ListUserPlaylists,3005.490799987456,396,True,
+ListUser,3002.4121000024024,37810,True,
+ListMusic,3005.7837999920594,260651,True,
+ListMusic,3008.9369999914197,260651,True,
+ListUser,3009.544400003506,37810,True,
+ListMusic,3012.892600003397,260651,True,
+ListMusic,3016.468799993163,260651,True,
+ListUserPlaylists,3016.610100006801,301,True,
+ListUser,3017.716100002872,37810,True,
+ListMusicPlaylists,3009.177499989164,633,True,
+ListMusic,3045.891000001575,260651,True,
+ListMusicPlaylists,2045.9374000056414,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2046.1834999878192,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2057.9007000051206,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2059.232100000372,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2045.4201999964425,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2030.0848000042606,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2046.2754999898607,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2044.823300006101,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2046.219399999245,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,3024.168000003556,623,True,
+ListMusicPlaylists,3025.4619999905117,592,True,
+ListMusicPlaylists,3025.3501999977743,1427,True,
+ListMusicPlaylists,3025.2685000014026,868,True,
+ListMusic,3029.258900001878,260651,True,
+ListUser,3035.318800000823,37810,True,
+ListUserPlaylists,3035.2691000007326,236,True,
+ListUser,3035.5821999983164,37810,True,
+ListMusicPlaylists,3035.521099998732,1107,True,
+ListMusicPlaylists,3035.4436000052374,562,True,
+ListMusicPlaylists,3024.5239999931073,674,True,
+ListMusic,3027.665399989928,260651,True,
+ListUser,3013.070400003926,37810,True,
+ListUser,3012.40730000427,37810,True,
+ListMusicPlaylists,3011.9783999980427,752,True,
+ListUser,3012.1718000009423,37810,True,
+ListPlaylistMusic,3012.099699990358,813,True,
+ListUserPlaylists,3012.049900004058,175,True,
+ListMusic,3015.5238999868743,260651,True,
+ListMusic,3018.9225999929477,260651,True,
+ListUserPlaylists,3018.924699994386,287,True,
+ListUserPlaylists,3018.884099990828,796,True,
+ListUser,3019.4632000057027,37810,True,
+ListPlaylistMusic,3019.420500000706,553,True,
+ListUserPlaylists,3019.357900004252,35,True,
+ListUser,3020.004500009236,37810,True,
+ListMusicPlaylists,3019.75950000633,558,True,
+ListMusic,3023.0852000095183,260651,True,
+ListUserPlaylists,3022.9760999936843,192,True,
+ListMusic,3025.9679000009783,260651,True,
+ListUserPlaylists,3025.87310000672,35,True,
+ListPlaylistMusic,3019.7018000035314,710,True,
+ListMusic,3021.2407000071835,260651,True,
+ListUser,3021.4368000015384,37810,True,
+ListPlaylistMusic,3021.271200006595,347,True,
+ListMusicPlaylists,3021.0373000008985,1283,True,
+ListPlaylistMusic,3020.902999996906,869,True,
+ListUserPlaylists,3020.772300005774,188,True,
+ListMusicPlaylists,3020.6360000011045,36,True,
+ListPlaylistMusic,3020.5019999993965,499,True,
+ListMusicPlaylists,3017.7809999877354,703,True,
+ListUser,3017.9542999976547,37810,True,
+ListUserPlaylists,3017.815100000007,293,True,
+ListMusic,3019.3755000072997,260651,True,
+ListUserPlaylists,3019.0308000019286,369,True,
+ListPlaylistMusic,3018.817999996827,346,True,
+ListUser,2240.7112999935634,37810,True,
+ListUser,2246.414299996104,37810,True,
+ListPlaylistMusic,2246.142799995141,398,True,
+ListMusic,2250.7308999920497,260651,True,
+ListUserPlaylists,2248.9024000096833,291,True,
+ListUserPlaylists,2248.7838999950327,155,True,
+ListMusic,2240.231200004928,260651,True,
+ListUser,2240.2990000118734,37810,True,
+ListUser,2239.5670999976574,37810,True,
+ListMusicPlaylists,2225.5561999918427,1063,True,
+ListPlaylistMusic,2225.2849000069546,762,True,
+ListPlaylistMusic,2225.1382999966154,923,True,
+ListMusic,2228.704299996025,260651,True,
+ListMusic,2232.2193999862066,260651,True,
+ListUser,2232.899800001178,37810,True,
+ListMusicPlaylists,2232.6889999967534,455,True,
+ListUserPlaylists,2232.474499993259,551,True,
+ListMusic,2236.046999998507,260651,True,
+ListMusicPlaylists,2235.9316000074614,569,True,
+ListMusicPlaylists,2235.839799992391,498,True,
+ListUserPlaylists,2235.763800010318,255,True,
+ListMusicPlaylists,2235.6490999954985,166,True,
+ListUser,2236.215800003265,37810,True,
+ListPlaylistMusic,2236.145100003341,402,True,
+ListMusicPlaylists,2240.239400009159,747,True,
+ListUserPlaylists,2235.6908000074327,156,True,
+ListUserPlaylists,2235.6046000058996,149,True,
+ListUserPlaylists,2235.5364999966696,186,True,
+ListUserPlaylists,2235.446699996828,164,True,
+ListPlaylistMusic,2235.319500003243,1071,True,
+ListMusic,2238.0590999964625,260651,True,
+ListMusic,2241.6708000091603,260651,True,
+ListMusicPlaylists,2241.764199992758,1093,True,
+ListUserPlaylists,2239.914799996768,358,True,
+ListMusicPlaylists,2238.29389999446,770,True,
+ListPlaylistMusic,2238.21370000951,451,True,
+ListMusic,2241.8527000118047,260651,True,
+ListMusicPlaylists,2241.812400010531,752,True,
+ListUser,2232.6827000069898,37810,True,
+ListUser,2233.088699998916,37810,True,
+ListMusicPlaylists,2232.9541000071913,785,True,
+ListMusic,2234.6251999988453,260651,True,
+ListUserPlaylists,2229.8046999931103,324,True,
+ListMusicPlaylists,2229.478900000686,458,True,
+ListPlaylistMusic,2229.2574000020977,664,True,
+ListUserPlaylists,2229.057599994121,35,True,
+ListPlaylistMusic,2185.3788000007626,1023,True,
+ListPlaylistMusic,2030.9670999995433,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2016.4075999928173,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2031.4803999935975,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2015.7337999989977,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2015.2708000096027,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2047.3557000077562,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2031.9858000002569,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2031.8132999964291,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2031.675100006396,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2555.39600001066,260651,True,
+ListMusic,2565.638599990052,260651,True,
+ListMusic,2571.8492999876617,260651,True,
+ListUser,2572.612499992829,37810,True,
+ListUserPlaylists,2571.16269999824,167,True,
+ListPlaylistMusic,2557.5725000089733,399,True,
+ListPlaylistMusic,2557.1093000035034,555,True,
+ListUserPlaylists,2556.8754999985686,123,True,
+ListMusicPlaylists,2556.716899998719,761,True,
+ListUserPlaylists,2556.595899994136,151,True,
+ListUserPlaylists,2556.4669000013964,356,True,
+ListUser,2556.9907000026433,37810,True,
+ListPlaylistMusic,2556.8734999978915,457,True,
+ListUserPlaylists,2556.711199998972,35,True,
+ListMusic,2561.361100000795,260651,True,
+ListMusic,2564.0602000057697,260651,True,
+ListMusicPlaylists,2563.9429000002565,561,True,
+ListPlaylistMusic,2563.7877999979537,297,True,
+ListMusicPlaylists,2560.477799997898,515,True,
+ListUserPlaylists,2560.3467999899294,277,True,
+ListPlaylistMusic,2560.2851000003284,446,True,
+ListMusicPlaylists,2560.1997999910964,726,True,
+ListUserPlaylists,2560.1160999940475,405,True,
+ListUserPlaylists,2560.0698000052944,262,True,
+ListPlaylistMusic,2560.0062999874353,1076,True,
+ListPlaylistMusic,2559.8629000014625,1029,True,
+ListMusic,2563.743299993803,260651,True,
+ListMusicPlaylists,2561.783799988916,297,True,
+ListUser,2562.1025000000373,37810,True,
+ListUserPlaylists,2557.5193999975454,174,True,
+ListMusic,2559.469799991348,260651,True,
+ListUserPlaylists,2559.3569000047864,194,True,
+ListMusicPlaylists,2559.236000000965,987,True,
+ListPlaylistMusic,2559.0987999894423,345,True,
+ListMusicPlaylists,2557.4580999964382,1164,True,
+ListMusic,2561.0909999959404,260651,True,
+ListMusic,2563.7171999987913,260651,True,
+ListUser,2564.08250000095,37810,True,
+ListMusic,2566.832299999078,260651,True,
+ListMusicPlaylists,2566.788900003303,419,True,
+ListPlaylistMusic,2566.6916000045603,708,True,
+ListPlaylistMusic,2566.5557000029366,819,True,
+ListMusicPlaylists,2566.4224999927683,467,True,
+ListMusic,2565.810200001579,260651,True,
+ListMusic,2568.031600007089,260651,True,
+ListMusicPlaylists,2567.958000014187,1259,True,
+ListPlaylistMusic,2451.696800009813,923,True,
+ListMusicPlaylists,2452.510400005849,524,True,
+ListMusicPlaylists,2452.361900010146,970,True,
+ListUserPlaylists,2451.357800004189,149,True,
+ListUser,2452.283399994485,37810,True,
+ListMusicPlaylists,2452.238400001079,855,True,
+ListPlaylistMusic,2446.157200000016,1019,True,
+ListMusicPlaylists,2446.0206999938237,999,True,
+ListUserPlaylists,2450.8881000074325,168,True,
+ListUser,2451.5372999885585,37810,True,
+ListUserPlaylists,2451.4227000036044,174,True,
+ListUser,2451.9438999996055,37810,True,
+ListUserPlaylists,2449.84139999724,214,True,
+ListUser,2446.7862000019522,37810,True,
+ListUserPlaylists,2446.247100000619,35,True,
+ListUserPlaylists,2446.0986999911256,227,True,
+ListPlaylistMusic,2445.9730999951717,558,True,
+ListUserPlaylists,2431.1428999935742,35,True,
+ListUser,2431.431799996062,37810,True,
+ListMusic,2436.03830000211,260651,True,
+ListMusic,2439.2661999881966,260651,True,
+ListPlaylistMusic,2439.1650000034133,977,True,
+ListMusic,2442.191099995398,260651,True,
+ListUser,2442.6527000032365,37810,True,
+ListUserPlaylists,2442.5040999922203,129,True,
+ListMusicPlaylists,2442.3603999894112,970,True,
+ListMusic,2445.5266000004485,260651,True,
+ListMusicPlaylists,2444.988600007491,1125,True,
+ListMusicPlaylists,2444.547600010992,731,True,
+ListMusic,2447.4243000004208,260651,True,
+ListPlaylistMusic,2447.2804999968503,925,True,
+ListMusicPlaylists,2442.6776000036625,542,True,
+ListPlaylistMusic,2441.8647999991663,656,True,
+ListUser,2442.0327999978326,37810,True,
+ListPlaylistMusic,2441.9293999962974,611,True,
+ListMusic,2446.1948000098346,260651,True,
+ListMusicPlaylists,2448.5375999938697,1393,True,
+ListPlaylistMusic,2448.3277999970596,349,True,
+ListMusicPlaylists,2448.1887000001734,879,True,
+ListMusicPlaylists,2448.04029999068,471,True,
+ListMusic,2450.783300009789,260651,True,
+ListUser,2448.0467999965185,37810,True,
+ListPlaylistMusic,2447.901499996078,971,True,
+ListUser,2448.279900010675,37810,True,
+ListMusicPlaylists,2448.169399998733,839,True,
+ListPlaylistMusic,2448.0451999988873,976,True,
+ListMusic,2449.882399989292,260651,True,
+ListUser,2058.1934999936493,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2025.872199999867,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2026.861699996516,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2057.3373999941396,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2044.241299998248,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2042.6509000099031,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2046.670700001414,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2046.5478999976767,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2064.2091000045184,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2334.1911000024993,346,True,
+ListUser,2329.6827000012854,37810,True,
+ListMusicPlaylists,2323.3057000034023,903,True,
+ListUserPlaylists,2323.0899999907706,35,True,
+ListMusicPlaylists,2322.924799998873,748,True,
+ListMusic,2327.721900001052,260651,True,
+ListMusic,2342.390299992985,260651,True,
+ListPlaylistMusic,2342.3781000019517,446,True,
+ListUserPlaylists,2339.5098999899346,389,True,
+ListUser,2340.1052999979584,37810,True,
+ListPlaylistMusic,2339.937299999292,611,True,
+ListMusicPlaylists,2339.7839999961434,1020,True,
+ListUserPlaylists,2339.6334999997634,565,True,
+ListMusic,2343.5320999997202,260651,True,
+ListPlaylistMusic,2341.59229999932,454,True,
+ListUserPlaylists,2338.2586000079755,247,True,
+ListMusic,2341.2823999969987,260651,True,
+ListUser,2341.9389000046067,37810,True,
+ListUserPlaylists,2341.8562000006204,270,True,
+ListPlaylistMusic,2341.6877999989083,1026,True,
+ListMusic,2344.4364000024507,260651,True,
+ListUserPlaylists,2344.3913999944925,173,True,
+ListPlaylistMusic,2344.2611999926157,918,True,
+ListPlaylistMusic,2344.0973999968264,556,True,
+ListMusic,2346.3743000029353,260651,True,
+ListMusicPlaylists,2346.353499990073,665,True,
+ListUser,2343.587600000319,37810,True,
+ListUserPlaylists,2343.456899994635,248,True,
+ListMusic,2346.490099997027,260651,True,
+ListMusicPlaylists,2346.4445999998134,628,True,
+ListPlaylistMusic,2344.665900003747,1017,True,
+ListMusicPlaylists,2344.5129999890924,36,True,
+ListUser,2344.799900005455,37810,True,
+ListUser,2345.0282999983756,37810,True,
+ListPlaylistMusic,2344.884899997851,496,True,
+ListUser,2343.6231999949086,37810,True,
+ListUser,2332.188700005645,37810,True,
+ListMusic,2334.5815999928163,260651,True,
+ListUserPlaylists,2334.389600000577,164,True,
+ListUser,2334.5725999970455,37810,True,
+ListUser,2334.7699000005377,37810,True,
+ListMusicPlaylists,2334.6343000011984,752,True,
+ListMusic,2336.2895000027493,260651,True,
+ListUserPlaylists,2336.163999993005,238,True,
+ListUser,2333.7502000067616,37810,True,
+ListMusic,2336.127700007637,260651,True,
+ListUserPlaylists,2032.9186999879312,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2033.6880999966525,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2033.0744000093546,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2049.9731000018073,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2030.8554000075674,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2218.0347999965306,260651,True,
+ListPlaylistMusic,2226.1695000051986,351,True,
+ListUser,2226.7949000088265,37810,True,
+ListUser,2228.226999999606,37810,True,
+ListPlaylistMusic,2226.3182000024244,555,True,
+ListPlaylistMusic,2226.1961000040174,502,True,
+ListUser,2226.487400010228,37810,True,
+ListUser,2226.6994999954477,37810,True,
+ListMusicPlaylists,2214.79119999276,702,True,
+ListPlaylistMusic,2214.510899997549,975,True,
+ListMusicPlaylists,2214.0184000018053,436,True,
+ListPlaylistMusic,2213.8379999960307,604,True,
+ListPlaylistMusic,2213.6528999981238,506,True,
+ListUserPlaylists,2213.516300005722,223,True,
+ListMusicPlaylists,2213.3662999985972,132,True,
+ListUser,2213.5815000074217,37810,True,
+ListMusicPlaylists,2213.4370999992825,475,True,
+ListMusicPlaylists,2213.340699992841,816,True,
+ListMusic,2215.603699994972,260651,True,
+ListPlaylistMusic,2215.5391000123927,451,True,
+ListPlaylistMusic,2211.596399996779,709,True,
+ListUserPlaylists,2211.456299992278,35,True,
+ListPlaylistMusic,2211.348100012401,288,True,
+ListUserPlaylists,2210.436399996979,796,True,
+ListUser,2210.6662999867694,37810,True,
+ListMusicPlaylists,2210.5412000091746,671,True,
+ListMusicPlaylists,2203.49189999979,1159,True,
+ListPlaylistMusic,2203.078299993649,398,True,
+ListMusic,2207.7312000037637,260651,True,
+ListMusicPlaylists,2207.690700000967,1411,True,
+ListMusic,2211.9165000040084,260651,True,
+ListUser,2212.6095999992685,37810,True,
+ListUserPlaylists,2212.507500007632,35,True,
+ListPlaylistMusic,2212.347900000168,974,True,
+ListMusic,2217.1702000050573,260651,True,
+ListUserPlaylists,2214.3081999965943,267,True,
+ListMusicPlaylists,2208.6451000068337,498,True,
+ListUserPlaylists,2208.4478000033414,428,True,
+ListPlaylistMusic,2208.3113999979105,403,True,
+ListUserPlaylists,2208.20019999519,329,True,
+ListUserPlaylists,2208.0898999993224,35,True,
+ListUserPlaylists,2207.9836999910185,35,True,
+ListPlaylistMusic,2207.819000002928,399,True,
+ListMusic,2212.3504000046523,260651,True,
+ListMusic,2217.0935000031022,260651,True,
+ListUser,2217.8222999937134,37810,True,
+ListUserPlaylists,2215.2311999961967,347,True,
+ListMusic,2074.9291999964043,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2048.6432000034256,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2040.2352000091923,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2050.645000010263,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2667.545699994662,237,True,
+ListPlaylistMusic,2668.867499989574,857,True,
+ListUser,2670.071200001985,37810,True,
+ListMusic,2675.4445000115084,260651,True,
+ListPlaylistMusic,2675.4897000064375,455,True,
+ListMusicPlaylists,2670.9135999990394,503,True,
+ListMusic,2665.531300008297,260651,True,
+ListMusicPlaylists,2665.3851000010036,891,True,
+ListPlaylistMusic,2665.214199994807,765,True,
+ListMusic,2668.416399988928,260651,True,
+ListUser,2668.911600005231,37810,True,
+ListMusicPlaylists,2668.803599997773,1145,True,
+ListUser,2669.100500002969,37810,True,
+ListPlaylistMusic,2666.733399993973,660,True,
+ListUserPlaylists,2666.577199997846,178,True,
+ListMusicPlaylists,2666.4584999962244,730,True,
+ListUser,2666.9382999971276,37810,True,
+ListUser,2666.171499993652,37810,True,
+ListMusic,2669.593899991014,260651,True,
+ListMusicPlaylists,2669.5883000065805,1021,True,
+ListUserPlaylists,2660.3665000002366,219,True,
+ListUser,2660.8864000008907,37810,True,
+ListMusic,2664.889400009997,260651,True,
+ListMusic,2668.111699997098,260651,True,
+ListUserPlaylists,2668.0401999910828,35,True,
+ListMusic,2671.6035999997985,260651,True,
+ListMusic,2674.7720999992453,260651,True,
+ListPlaylistMusic,2674.6665999962715,454,True,
+ListUserPlaylists,2674.5516000082716,141,True,
+ListPlaylistMusic,2674.446300006821,819,True,
+ListUserPlaylists,2674.325999993016,147,True,
+ListUser,2674.8729000100866,37810,True,
+ListPlaylistMusic,2670.8037000062177,874,True,
+ListMusicPlaylists,2670.585999992909,756,True,
+ListMusic,2673.919900000328,260651,True,
+ListMusicPlaylists,2673.851300001843,699,True,
+ListUserPlaylists,2673.716899997089,129,True,
+ListMusicPlaylists,2673.5843000060413,833,True,
+ListPlaylistMusic,2673.426000008476,664,True,
+ListPlaylistMusic,2673.299100002623,394,True,
+ListUser,2673.5047999973176,37810,True,
+ListMusic,2675.2124999911757,260651,True,
+ListUser,2672.370600004797,37810,True,
+ListPlaylistMusic,2672.1835999924224,555,True,
+ListMusic,2674.083200006862,260651,True,
+ListUser,2674.303499996313,37810,True,
+ListPlaylistMusic,2043.5877999989316,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2045.0205000088317,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2044.0481999976328,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2045.5421000078786,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2060.286299994914,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2036.2755000096513,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2036.119600001257,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2037.9585999908159,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2043.553299998166,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,3090.3150999947684,169,True,
+ListUserPlaylists,3074.7456999961287,149,True,
+ListMusic,3077.242600003956,260651,True,
+ListMusicPlaylists,3083.386400001473,322,True,
+ListMusicPlaylists,3082.8629000025103,604,True,
+ListMusic,3087.798599997768,260651,True,
+ListMusic,3091.3333000062266,260651,True,
+ListPlaylistMusic,3091.4226999884704,451,True,
+ListMusic,3094.6890999912284,260651,True,
+ListUserPlaylists,3094.5937000069534,390,True,
+ListMusic,3097.530999992159,260651,True,
+ListMusicPlaylists,3097.4348000017926,897,True,
+ListUser,3097.9021999955876,37810,True,
+ListMusicPlaylists,3097.783100005472,754,True,
+ListUser,3098.2013000029838,37810,True,
+ListPlaylistMusic,3098.0426000023726,871,True,
+ListUserPlaylists,3097.9237999999896,325,True,
+ListPlaylistMusic,3097.8071999998065,602,True,
+ListPlaylistMusic,3097.6958999963244,663,True,
+ListUserPlaylists,3097.580799993011,293,True,
+ListUser,3098.009199995431,37810,True,
+ListMusic,3102.3736000061035,260651,True,
+ListUserPlaylists,3102.546199996141,260,True,
+ListMusicPlaylists,3102.4949999991804,596,True,
+ListUser,3103.1184000021312,37810,True,
+ListUser,3103.5516999982065,37810,True,
+ListUser,3104.0097000077367,37810,True,
+ListMusicPlaylists,3103.919400004088,671,True,
+ListPlaylistMusic,3103.8144000049215,867,True,
+ListUserPlaylists,3103.696999998647,281,True,
+ListUserPlaylists,3094.4378999993205,35,True,
+ListMusic,3097.6019999943674,260651,True,
+ListPlaylistMusic,3097.5241000123788,764,True,
+ListUser,3098.1765000033192,37810,True,
+ListUser,3098.540699997102,37810,True,
+ListMusicPlaylists,3098.3785999997053,903,True,
+ListMusic,3100.4443999991054,260651,True,
+ListUserPlaylists,3100.241599997389,324,True,
+ListMusic,3102.0171999989543,260651,True,
+ListMusic,3104.115800000727,260651,True,
+ListPlaylistMusic,3104.030499991495,815,True,
+ListMusicPlaylists,3103.913899991312,288,True,
+ListMusic,3105.486700005713,260651,True,
+ListUserPlaylists,3105.4154000012204,219,True,
+ListMusicPlaylists,3102.424800003064,1233,True,
+ListPlaylistMusic,3102.3071999952663,298,True,
+ListUser,3102.5567000033334,37810,True,
+ListUserPlaylists,2122.487499989802,508,True,
+ListUserPlaylists,2123.369199995068,168,True,
+ListPlaylistMusic,2123.0653999955393,817,True,
+ListMusicPlaylists,2109.62320001272,371,True,
+ListUser,2110.9384000010323,37810,True,
+ListPlaylistMusic,2110.838499997044,504,True,
+ListMusicPlaylists,2103.8052999938373,618,True,
+ListUser,2110.900200001197,37810,True,
+ListUser,2154.9914999923203,37810,True,
+ListPlaylistMusic,2153.945800004294,713,True,
+ListMusic,2158.8316999987,260651,True,
+ListUserPlaylists,2158.783199993195,196,True,
+ListMusicPlaylists,2157.7689000114333,501,True,
+ListMusicPlaylists,2157.458300003782,786,True,
+ListUser,2158.1283999985317,37810,True,
+ListUserPlaylists,2158.0025000002934,35,True,
+ListMusicPlaylists,2157.869499991648,577,True,
+ListMusicPlaylists,2157.72959998867,640,True,
+ListPlaylistMusic,2154.434799987939,868,True,
+ListMusic,2159.0093999984674,260651,True,
+ListUser,2159.365899991826,37810,True,
+ListMusic,2160.3189000015846,260651,True,
+ListUser,2153.336199990008,37810,True,
+ListMusicPlaylists,2153.124599994044,836,True,
+ListMusicPlaylists,2152.776899994933,677,True,
+ListUser,2147.0401999977184,37810,True,
+ListUserPlaylists,2146.6503999981796,35,True,
+ListUser,2146.7811000038637,37810,True,
+ListPlaylistMusic,2146.4984999911394,656,True,
+ListMusic,2148.929999995744,260651,True,
+ListPlaylistMusic,2148.807499994291,400,True,
+ListMusicPlaylists,2146.4348000008613,872,True,
+ListUserPlaylists,2146.2035000004107,35,True,
+ListUserPlaylists,2146.0481000103755,178,True,
+ListUserPlaylists,2144.9745999998413,130,True,
+ListUser,2144.755900008022,37810,True,
+ListPlaylistMusic,2144.6676999912597,871,True,
+ListPlaylistMusic,2144.586899987189,496,True,
+ListMusicPlaylists,2144.514600004186,416,True,
+ListMusicPlaylists,2144.4532000023173,657,True,
+ListPlaylistMusic,2144.394499991904,1035,True,
+ListMusicPlaylists,2143.151600001147,1140,True,
+ListPlaylistMusic,2143.0219000030775,869,True,
+ListUser,2143.5836000018753,37810,True,
+ListUserPlaylists,2143.483299994841,543,True,
+ListUserPlaylists,2143.395799997961,252,True,
+ListPlaylistMusic,2082.058899992262,917,True,
+ListMusic,2088.219900004333,260651,True,
+ListPlaylistMusic,2087.1516999904998,772,True,
+ListMusic,2077.5052000099095,260651,True,
+ListMusic,2089.2665999999736,260651,True,
+ListUser,2089.5854999980656,37810,True,
+ListUser,2090.108500007773,37810,True,
+ListUserPlaylists,2090.0026000017533,358,True,
+ListPlaylistMusic,2075.6806999997934,772,True,
+ListUserPlaylists,2075.2909000002546,427,True,
+ListUserPlaylists,2074.7645999945235,35,True,
+ListUser,2075.099699999555,37810,True,
+ListMusicPlaylists,2074.840999994194,1087,True,
+ListMusicPlaylists,2075.090599988471,1026,True,
+ListMusic,2077.9145999986213,260651,True,
+ListMusic,2079.8651999939466,260651,True,
+ListMusic,2082.1899000002304,260651,True,
+ListUser,2082.392099997378,37810,True,
+ListUserPlaylists,2082.225899997866,181,True,
+ListUser,2082.4018999992404,37810,True,
+ListMusicPlaylists,2082.2303000022657,171,True,
+ListMusicPlaylists,2082.0362999947974,330,True,
+ListMusicPlaylists,2081.866299995454,766,True,
+ListPlaylistMusic,2081.702299998142,975,True,
+ListMusic,2083.534300007159,260651,True,
+ListPlaylistMusic,2076.969299989287,442,True,
+ListUserPlaylists,2076.756900001783,248,True,
+ListUser,2077.2477999998955,37810,True,
+ListUserPlaylists,2077.0839999895543,308,True,
+ListUser,2077.7252999978373,37810,True,
+ListMusicPlaylists,2077.6684999873396,466,True,
+ListPlaylistMusic,2077.593499998329,399,True,
+ListMusic,2081.660499999998,260651,True,
+ListUserPlaylists,2081.577200005995,35,True,
+ListMusicPlaylists,2081.468300006236,1051,True,
+ListUser,2081.880400000955,37810,True,
+ListUser,2082.4278999934904,37810,True,
+ListPlaylistMusic,2082.3065000004135,710,True,
+ListUserPlaylists,2077.902199991513,145,True,
+ListPlaylistMusic,2077.747100003762,455,True,
+ListMusic,2081.5372000070056,260651,True,
+ListPlaylistMusic,2081.4547000045422,553,True,
+ListMusicPlaylists,2081.3290999940364,553,True,
+ListMusic,2082.9601000004914,260651,True,
+ListUser,2083.1853999989107,37810,True,
+ListUserPlaylists,2082.9850000009174,587,True,
+ListMusicPlaylists,2082.8338999999687,1183,True,
+ListUser,2557.1026999969035,37810,True,
+ListMusic,2564.9291000008816,260651,True,
+ListUserPlaylists,2564.8416000040015,136,True,
+ListPlaylistMusic,2564.7410999954445,812,True,
+ListMusicPlaylists,2564.6057999983896,714,True,
+ListUser,2564.8904999980005,37810,True,
+ListUser,2565.2506000042195,37810,True,
+ListUserPlaylists,2551.131999993231,317,True,
+ListMusic,2508.2134000113,260651,True,
+ListPlaylistMusic,2507.926400008728,918,True,
+ListUser,2508.413700008532,37810,True,
+ListUser,2508.859900000971,37810,True,
+ListPlaylistMusic,2508.498499999405,296,True,
+ListUser,2508.954500008258,37810,True,
+ListUser,2509.454500002903,37810,True,
+ListMusic,2513.1514000095194,260651,True,
+ListUserPlaylists,2513.1183000048622,429,True,
+ListMusic,2516.3678000099026,260651,True,
+ListUser,2521.651799994288,37810,True,
+ListUser,2518.532799993409,37810,True,
+ListMusicPlaylists,2518.3432000048924,512,True,
+ListPlaylistMusic,2518.1567999970866,293,True,
+ListMusicPlaylists,2517.990699998336,978,True,
+ListUser,2518.304299999727,37810,True,
+ListUser,2518.8196999952197,37810,True,
+ListUserPlaylists,2518.719300001976,295,True,
+ListPlaylistMusic,2518.623399999342,451,True,
+ListMusicPlaylists,2518.5311999957776,579,True,
+ListMusicPlaylists,2517.9981000110274,946,True,
+ListMusicPlaylists,2513.6796000006143,420,True,
+ListMusicPlaylists,2513.5511999978917,768,True,
+ListUser,2514.1414999961853,37810,True,
+ListMusicPlaylists,2514.0520999993896,734,True,
+ListMusic,2516.7486000136705,260651,True,
+ListMusicPlaylists,2516.647500000545,458,True,
+ListPlaylistMusic,2516.4762000058545,449,True,
+ListMusicPlaylists,2516.290300001856,279,True,
+ListUser,2516.101200002595,37810,True,
+ListUser,2516.1454000044614,37810,True,
+ListUserPlaylists,2515.955299997586,388,True,
+ListMusicPlaylists,2515.739399997983,348,True,
+ListUserPlaylists,2515.597699995851,132,True,
+ListMusic,2518.031100000371,260651,True,
+ListMusicPlaylists,2518.0144000041764,348,True,
+ListMusicPlaylists,2518.0005000001984,591,True,
+ListMusic,2520.4419999936363,260651,True,
+ListUserPlaylists,30017.061199992895,0,False,timed out
+ListUserPlaylists,30017.094799986808,0,False,timed out
+ListUserPlaylists,30016.886299999896,0,False,timed out
+ListUser,30015.59530000668,0,False,timed out
+ListMusic,30015.504499999224,0,False,timed out
+ListUserPlaylists,30016.93850000447,0,False,timed out
+ListUser,30017.559800005984,0,False,timed out
+ListUserPlaylists,30015.00159999705,0,False,timed out
+ListUser,30015.005599998403,0,False,timed out
+ListMusic,30016.018000009353,0,False,timed out
+ListUserPlaylists,30016.130700008944,0,False,timed out
+ListUserPlaylists,30014.323800001875,0,False,timed out
+ListUserPlaylists,30013.965600010124,0,False,timed out
+ListUser,30015.100599994184,0,False,timed out
+ListUser,30014.332099992316,0,False,timed out
+ListMusic,30016.0171000025,0,False,timed out
+ListUserPlaylists,30029.776299998048,0,False,timed out
+ListMusicPlaylists,30020.111899997573,0,False,timed out
+ListPlaylistMusic,30019.81969999906,0,False,timed out
+ListMusic,30019.846800001687,0,False,timed out
+ListMusic,30019.75140000286,0,False,timed out
+ListMusic,30020.813399998588,0,False,timed out
+ListMusicPlaylists,30021.700500001316,0,False,timed out
+ListPlaylistMusic,30015.528800009633,0,False,timed out
+ListUser,30016.726100002415,0,False,timed out
+ListUser,30016.593299995293,0,False,timed out
+ListPlaylistMusic,30016.558600007556,0,False,timed out
+ListPlaylistMusic,30016.48550000391,0,False,timed out
+ListMusicPlaylists,30020.51190000202,0,False,timed out
+ListMusic,30021.13890000328,0,False,timed out
+ListUser,30020.61920000415,0,False,timed out
+ListPlaylistMusic,30019.624299995485,0,False,timed out
+ListUser,30021.379699988756,0,False,timed out
+ListMusic,30020.793300005607,0,False,timed out
+ListUserPlaylists,30020.73780000501,0,False,timed out
+ListMusic,30019.12270000321,0,False,timed out
+ListMusicPlaylists,30021.864900001674,0,False,timed out
+ListPlaylistMusic,30020.35099999921,0,False,timed out
+ListPlaylistMusic,30020.867999992333,0,False,timed out
+ListPlaylistMusic,30024.97840000433,0,False,timed out
+ListMusic,30025.317499996163,0,False,timed out
+ListPlaylistMusic,30026.28960000584,0,False,timed out
+ListPlaylistMusic,30025.74270000332,0,False,timed out
+ListUserPlaylists,30025.71370000078,0,False,timed out
+ListMusic,30032.727700003306,0,False,timed out
+ListUser,30032.7510000061,0,False,timed out
+ListUserPlaylists,30032.564699999057,0,False,timed out
+ListUser,30032.557300000917,0,False,timed out
+ListPlaylistMusic,30032.590499991784,0,False,timed out
+ListMusicPlaylists,30028.38979999069,0,False,timed out
+ListPlaylistMusic,30032.49660000438,0,False,timed out
+ListMusic,30032.466799995746,0,False,timed out
+ListUser,30032.529899996007,0,False,timed out
+ListMusicPlaylists,30033.903099989402,0,False,timed out
+ListUserPlaylists,30033.527200008393,0,False,timed out
+ListMusic,30032.881700011785,0,False,timed out
+ListUser,30032.81839999545,0,False,timed out
+ListUser,30032.875099990633,0,False,timed out
+ListUserPlaylists,30032.861700005014,0,False,timed out
+ListMusicPlaylists,30049.791299999924,0,False,timed out
+ListUserPlaylists,30032.837599996128,0,False,timed out
+ListUser,30021.72089999658,0,False,timed out
+ListMusicPlaylists,30022.33530000376,0,False,timed out
+ListUser,30013.123999990057,0,False,timed out
+ListMusicPlaylists,30013.070999993943,0,False,timed out
+ListMusicPlaylists,30013.314800002263,0,False,timed out
+ListMusicPlaylists,30013.79809998616,0,False,timed out
+ListUserPlaylists,30014.56429999962,0,False,timed out
+ListPlaylistMusic,30013.589299996966,0,False,timed out
+ListMusic,30013.64509999985,0,False,timed out
+ListUserPlaylists,30014.723299987963,0,False,timed out
+ListUser,30014.763200000743,0,False,timed out
+ListUserPlaylists,30014.179000005242,0,False,timed out
+ListMusicPlaylists,30015.11560000654,0,False,timed out
+ListMusic,30017.50699999684,0,False,timed out
+ListUserPlaylists,30018.12220001011,0,False,timed out
+ListUser,30021.82169999287,0,False,timed out
+ListPlaylistMusic,30021.80839999346,0,False,timed out
+ListPlaylistMusic,30015.80009999452,0,False,timed out
+ListMusicPlaylists,30053.403999991133,0,False,timed out
+ListPlaylistMusic,30053.249000004143,0,False,timed out
+ListMusicPlaylists,30053.281600004993,0,False,timed out
+ListUserPlaylists,30053.994900008547,0,False,timed out
+ListUserPlaylists,30059.91670000367,0,False,timed out
+ListPlaylistMusic,30057.492599997204,0,False,timed out
+ListPlaylistMusic,30057.51610000152,0,False,timed out
+ListUserPlaylists,30057.539800007362,0,False,timed out
+ListUser,30057.595700011007,0,False,timed out
+ListUser,30057.646200002637,0,False,timed out
+ListUserPlaylists,30057.8480999975,0,False,timed out
+ListMusic,30059.33069999446,0,False,timed out
+ListMusicPlaylists,30057.386400003452,0,False,timed out
+ListMusicPlaylists,30057.477299997117,0,False,timed out
+ListMusicPlaylists,30058.65280001308,0,False,timed out
+ListUser,30016.483899991727,0,False,timed out
+ListUser,30016.486799999257,0,False,timed out
+ListUserPlaylists,30016.35220000753,0,False,timed out
+ListMusic,30016.354899998987,0,False,timed out
+ListMusicPlaylists,2259.5919000013964,435,True,
+ListUser,2261.06499999878,37810,True,
+ListUserPlaylists,2260.9356000029948,393,True,
+ListPlaylistMusic,2260.7666999974754,503,True,
+ListMusicPlaylists,2251.7094999930123,677,True,
+ListUserPlaylists,2251.0326000046916,35,True,
+ListUserPlaylists,2245.6296000018483,168,True,
+ListMusic,2253.2214999955613,260651,True,
+ListUser,2253.8977000076557,37810,True,
+ListUser,2254.775300010806,37810,True,
+ListMusicPlaylists,2254.76759999583,647,True,
+ListUserPlaylists,2254.704300008598,35,True,
+ListMusic,2258.5682999924757,260651,True,
+ListUserPlaylists,2258.547399993404,168,True,
+ListPlaylistMusic,2258.264300005976,611,True,
+ListMusicPlaylists,2255.4170999937924,452,True,
+ListUser,2255.6334999972023,37810,True,
+ListUser,2256.1363999993773,37810,True,
+ListMusicPlaylists,2256.0375000030035,1074,True,
+ListUserPlaylists,2255.002299993066,178,True,
+ListUserPlaylists,2254.8724000080256,287,True,
+ListUser,2255.474799996591,37810,True,
+ListUser,2256.053899996914,37810,True,
+ListMusic,2260.1818999974057,260651,True,
+ListPlaylistMusic,2258.634900004836,979,True,
+ListUserPlaylists,2258.4714999975404,179,True,
+ListPlaylistMusic,2258.354199992027,974,True,
+ListMusic,2261.607299995376,260651,True,
+ListUser,2262.1873000025516,37810,True,
+ListPlaylistMusic,2260.556599998381,1079,True,
+ListUser,2261.00349999615,37810,True,
+ListUserPlaylists,2263.9615000080084,649,True,
+ListUser,2261.8038000073284,37810,True,
+ListPlaylistMusic,2261.726600001566,455,True,
+ListMusic,2265.4827999940608,260651,True,
+ListMusicPlaylists,2265.451300001587,195,True,
+ListUserPlaylists,2264.483000006294,379,True,
+ListMusic,2267.855400001281,260651,True,
+ListUser,2268.4225999983028,37810,True,
+ListUser,2268.9835999917705,37810,True,
+ListPlaylistMusic,2263.944200007245,449,True,
+ListUserPlaylists,2263.753399995039,276,True,
+ListUserPlaylists,2263.6135000066133,230,True,
+ListUser,2264.1211000009207,37810,True,
+ListPlaylistMusic,2262.6347999903373,606,True,
+ListMusic,2265.792900012457,260651,True,
+ListUserPlaylists,2265.6987000082154,35,True,
+ListPlaylistMusic,2332.4985000072047,454,True,
+ListMusicPlaylists,2329.845899992506,843,True,
+ListMusic,2334.4393000006676,260651,True,
+ListMusicPlaylists,2334.407599992119,492,True,
+ListPlaylistMusic,2334.3581999943126,1010,True,
+ListMusicPlaylists,2333.2429000001866,678,True,
+ListPlaylistMusic,2340.2328999945894,977,True,
+ListMusic,2345.54449999996,260651,True,
+ListPlaylistMusic,2335.97230000305,400,True,
+ListUser,2336.133200005861,37810,True,
+ListPlaylistMusic,2335.533099991153,913,True,
+ListMusic,2338.608399993973,260651,True,
+ListMusic,2341.7852999991737,260651,True,
+ListMusicPlaylists,2341.7451999994228,452,True,
+ListPlaylistMusic,2341.6811999923084,611,True,
+ListUser,2342.1778000047198,37810,True,
+ListMusic,2345.503100004862,260651,True,
+ListUserPlaylists,2343.0867999995826,334,True,
+ListMusic,2337.172300001839,260651,True,
+ListMusic,2340.160100007779,260651,True,
+ListUserPlaylists,2340.199800004484,446,True,
+ListUser,2340.7847000053152,37810,True,
+ListUser,2341.269900003681,37810,True,
+ListPlaylistMusic,2341.154200010351,1063,True,
+ListPlaylistMusic,2341.0441000014544,346,True,
+ListPlaylistMusic,2340.770499999053,610,True,
+ListMusicPlaylists,2340.4978000035044,166,True,
+ListUserPlaylists,2340.330699997139,173,True,
+ListMusic,2343.62549999787,260651,True,
+ListUser,2344.282900012331,37810,True,
+ListUser,2344.875700000557,37810,True,
+ListPlaylistMusic,2344.8246999905678,660,True,
+ListUserPlaylists,2344.7646999993594,141,True,
+ListUserPlaylists,2339.7297999908915,456,True,
+ListUser,2340.0532999949064,37810,True,
+ListMusic,2343.53289999126,260651,True,
+ListUser,2344.096199987689,37810,True,
+ListUserPlaylists,2344.010499989963,243,True,
+ListMusic,2347.012400001404,260651,True,
+ListMusic,2350.116399989929,260651,True,
+ListUserPlaylists,2349.97339999245,523,True,
+ListUser,2350.5227000132436,37810,True,
+ListUser,2351.173499992001,37810,True,
+ListUserPlaylists,2351.075899990974,236,True,
+ListPlaylistMusic,2350.9321000019554,294,True,
+ListPlaylistMusic,2350.8050000091316,551,True,
+ListMusic,2087.898600002518,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2088.1879000080517,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2089.3456999910995,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2089.0536999941105,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2054.2593999998644,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2051.5146999969147,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2050.748699999531,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2052.3022999987006,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2054.064300013124,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2052.8825000073994,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2054.0178999945056,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2047.7362999954494,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2053.8507999881404,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2055.050199996913,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2050.0008999952115,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2052.4857999989763,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2056.4944999932777,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2050.786899999366,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2049.177500011865,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2057.854500002577,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2055.607100002817,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2056.4750999910757,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2051.6296999994665,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2057.4453999870457,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2052.853100001812,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2054.075499996543,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2052.5017000036314,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2056.0491000069305,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2057.2779000067385,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2038.070599999628,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2054.5916999981273,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2052.1617000049446,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2052.565299993148,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2052.0241999911377,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2055.900699997437,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2056.7456999997376,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2053.8085000007413,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2069.0929999982473,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2067.010400001891,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2070.724599994719,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2066.9441999925766,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2066.568299997016,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2061.7391999985557,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2063.981600003899,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2053.823199996259,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2054.6324999886565,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2047.8459000005387,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2049.357500000042,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2055.4383999988204,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2048.5983999969903,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2050.2035999961663,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2049.1119000071194,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2049.5233999972697,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2056.5503999969224,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2046.9777999969665,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2061.6964000073494,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2061.2862999987556,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2057.253099992522,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2058.3478000044124,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2062.8954999992857,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2057.644500004244,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2062.790200012387,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2059.445799997775,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2890.5796999897575,260651,True,
+ListMusicPlaylists,2898.5821999958716,868,True,
+ListMusicPlaylists,2898.3823000016855,805,True,
+ListMusicPlaylists,2896.9691000093007,662,True,
+ListUserPlaylists,2896.6574000078253,410,True,
+ListMusic,2900.4235999891534,260651,True,
+ListPlaylistMusic,2900.427300002775,457,True,
+ListPlaylistMusic,2898.008899996057,919,True,
+ListPlaylistMusic,2897.8526999999303,924,True,
+ListMusic,2899.543599996832,260651,True,
+ListPlaylistMusic,2899.380699993344,1075,True,
+ListMusic,2900.9159999986878,260651,True,
+ListUser,2893.567200007965,37810,True,
+ListPlaylistMusic,2893.305000005057,716,True,
+ListUserPlaylists,2893.1375999964075,267,True,
+ListUserPlaylists,2893.0385999992723,165,True,
+ListMusic,2896.2406999926316,260651,True,
+ListMusic,2897.9207999946084,260651,True,
+ListPlaylistMusic,2897.794000004069,507,True,
+ListUser,2897.9912999930093,37810,True,
+ListMusicPlaylists,2897.8101999964565,721,True,
+ListPlaylistMusic,2897.6145000051474,401,True,
+ListPlaylistMusic,2897.456000006059,349,True,
+ListMusic,2895.3407000080915,260651,True,
+ListUserPlaylists,2895.2254000032553,186,True,
+ListMusic,2896.8674000061583,260651,True,
+ListMusicPlaylists,2896.7746999987867,842,True,
+ListUserPlaylists,2895.251800000551,413,True,
+ListPlaylistMusic,2895.1407999993535,716,True,
+ListMusic,2896.850400007679,260651,True,
+ListMusicPlaylists,2896.162400007597,821,True,
+ListMusic,2891.403600006015,260651,True,
+ListMusicPlaylists,2891.147299989825,754,True,
+ListMusic,2893.073800005368,260651,True,
+ListUserPlaylists,2891.7421999940416,330,True,
+ListPlaylistMusic,2891.5812999912305,1078,True,
+ListPlaylistMusic,2891.455099990708,823,True,
+ListMusicPlaylists,2877.77580000693,715,True,
+ListPlaylistMusic,2877.361999999266,762,True,
+ListMusic,2878.8560000102734,260651,True,
+ListUserPlaylists,2878.581299999496,216,True,
+ListUser,2878.7174000026425,37810,True,
+ListUser,2878.8867999974173,37810,True,
+ListPlaylistMusic,2878.710200006026,497,True,
+ListUserPlaylists,2878.49049999204,192,True,
+ListMusicPlaylists,2878.345099990838,548,True,
+ListMusic,2880.0367999938317,260651,True,
+ListPlaylistMusic,2024.0873999864561,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2041.0122000030242,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2040.7892000075663,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2056.1155999894254,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2055.9485999983735,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2053.475199994864,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2055.3169999911916,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2053.615199998603,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2048.1122999917716,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2047.6086999988183,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2054.9586999986786,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2051.0581999988062,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2055.0741000042763,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2055.893799988553,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2057.326699999976,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2057.0396999974037,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2057.436399991275,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2051.5965999948094,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2043.1934000080219,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2051.3663000019733,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2047.9202999995323,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2052.6606000057654,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2051.6108000010718,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2056.9795000046724,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2043.8532999978634,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2049.324199993862,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2057.005800001207,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2053.256800005329,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2058.8750000024447,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2052.6868000015384,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2054.347199999029,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2046.7214999953285,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2046.442599996226,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2046.8323999957647,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2046.5211999980966,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2053.1002000061562,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2060.3303000098094,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2061.9637000054354,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2052.981100001489,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2057.2298000042792,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2056.54940000386,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2048.9500999974553,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2055.077299999539,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2054.739300001529,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2041.9160000019474,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2041.1787000048207,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2054.9848999944516,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2053.682799989474,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2055.9311999968486,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2054.574699999648,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2054.433600002085,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2055.571200005943,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2025.849300000118,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2026.6048999910709,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2027.0476000005146,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2057.790600010776,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2025.6475999922259,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2054.846200000611,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2056.8447000114247,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2042.0164999959525,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2040.7446999888634,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2041.6436999948928,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2043.3300000004238,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2903.3476000040537,260651,True,
+ListUser,2911.435000001802,37810,True,
+ListUserPlaylists,2911.0230000078445,302,True,
+ListUser,2911.5173000027426,37810,True,
+ListUser,2912.0487999898614,37810,True,
+ListUserPlaylists,2911.980399992899,35,True,
+ListUserPlaylists,2909.920799997053,522,True,
+ListMusic,2904.4429999921704,260651,True,
+ListMusic,2908.6396000056993,260651,True,
+ListMusic,2911.942699996871,260651,True,
+ListMusicPlaylists,2911.903000000166,980,True,
+ListPlaylistMusic,2911.8430000089575,503,True,
+ListUserPlaylists,2909.8935999936657,123,True,
+ListPlaylistMusic,2909.7326999908546,713,True,
+ListUserPlaylists,2909.5908000017516,35,True,
+ListMusicPlaylists,2909.455800006981,765,True,
+ListPlaylistMusic,2897.219499995117,398,True,
+ListPlaylistMusic,2896.947300003376,293,True,
+ListPlaylistMusic,2896.7986999923596,397,True,
+ListPlaylistMusic,2896.686000007321,349,True,
+ListPlaylistMusic,2896.593600002234,1027,True,
+ListPlaylistMusic,2896.5028999955393,348,True,
+ListMusicPlaylists,2896.418400006951,678,True,
+ListMusic,2899.274499999592,260651,True,
+ListMusic,2902.539799993974,260651,True,
+ListMusicPlaylists,2902.5228999962565,678,True,
+ListPlaylistMusic,2902.3620000079973,760,True,
+ListMusic,2905.81499999098,260651,True,
+ListUser,2903.1401999964146,37810,True,
+ListUserPlaylists,2903.011399990646,35,True,
+ListMusic,2906.3185999984853,260651,True,
+ListMusic,2910.0954000023194,260651,True,
+ListUser,2910.7339000038337,37810,True,
+ListPlaylistMusic,2910.6991999869933,876,True,
+ListMusicPlaylists,2910.660599998664,452,True,
+ListUserPlaylists,2909.088200001861,365,True,
+ListUserPlaylists,2905.5817000044044,147,True,
+ListPlaylistMusic,2905.331700007082,606,True,
+ListMusicPlaylists,2904.3267000088235,547,True,
+ListUser,2900.0582000007853,37810,True,
+ListMusic,2903.587399996468,260651,True,
+ListMusic,2906.833299988648,260651,True,
+ListPlaylistMusic,2906.7119999963325,450,True,
+ListMusic,2908.330100006424,260651,True,
+ListUserPlaylists,2908.220400000573,243,True,
+ListMusicPlaylists,2908.0867000011494,192,True,
+ListUserPlaylists,2028.7779000063892,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2030.2733999997145,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2044.7035999968648,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2027.7451000001747,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2029.0787999983877,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2031.5898999979254,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2031.164500003797,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2047.632200003136,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2030.357300012838,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2030.8070999890333,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2031.325999996625,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2030.474500003038,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2039.1579999995884,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2035.2332999900682,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2036.6068000002997,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.614399989252,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2037.049799997476,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2042.8203000046778,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.154800000484,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.1812000016216,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2044.5871999982046,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2041.1982999939937,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.574499991024,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.459500003024,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2036.1459999985527,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2041.2857000046642,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.2047999990173,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2041.1199999944074,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2044.4530000095256,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2041.5474000037648,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2037.079600006109,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2041.167100003804,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2044.5850000105565,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2040.2012999984436,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2040.151799999876,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2040.0964000000386,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.514500007499,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.2629999949131,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2046.3408999930834,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2042.1045999974012,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2041.7975000018487,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2055.3011000010883,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2054.3436000007205,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2052.252800000133,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,3115.407099990989,37810,True,
+ListPlaylistMusic,2033.812100009527,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,3111.5121000038926,454,True,
+ListMusic,3117.609699998866,260651,True,
+ListPlaylistMusic,3117.4371000088286,708,True,
+ListMusic,3120.677800005069,260651,True,
+ListMusicPlaylists,3118.759000004502,1096,True,
+ListMusicPlaylists,3118.4528000012506,976,True,
+ListUser,3118.6242000112543,37810,True,
+ListMusicPlaylists,3118.4211000072537,847,True,
+ListPlaylistMusic,3117.234200006351,395,True,
+ListUser,3117.774800004554,37810,True,
+ListMusic,3111.1521999991965,260651,True,
+ListUserPlaylists,3110.8610999945085,35,True,
+ListMusic,3114.0262999979313,260651,True,
+ListMusicPlaylists,3113.9679000043543,673,True,
+ListMusic,3117.1829999948386,260651,True,
+ListMusicPlaylists,3117.1175000054063,508,True,
+ListPlaylistMusic,3117.0429999910994,765,True,
+ListUser,3117.561699997168,37810,True,
+ListMusic,3121.251200005645,260651,True,
+ListUserPlaylists,3121.1776999989524,427,True,
+ListUser,3121.6194000007818,37810,True,
+ListPlaylistMusic,2050.4447000130313,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2050.1796000025934,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2051.750300001004,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2049.807699993835,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2053.7709000054747,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2051.222300011432,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2069.9527000106173,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2050.716799989459,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2051.141000003554,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2053.2712999993237,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2052.751700000954,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2053.9891999942483,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2052.817199990386,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2051.213700004155,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2039.298300005612,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2040.5710999912117,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2039.1364999959478,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2038.9775000076042,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,3131.4153999992413,37810,True,
+ListUserPlaylists,3128.054400003748,597,True,
+ListMusicPlaylists,3127.965399995446,661,True,
+ListPlaylistMusic,3127.887299997383,553,True,
+ListMusic,3131.740199998603,260651,True,
+ListUserPlaylists,3131.6935000068042,446,True,
+ListMusic,3133.311400000821,260651,True,
+ListMusicPlaylists,3133.2084000023315,436,True,
+ListMusic,3134.9405000073602,260651,True,
+ListUser,3135.198499992839,37810,True,
+ListMusicPlaylists,3135.105699999258,614,True,
+ListMusicPlaylists,3132.9089000064414,1097,True,
+ListUser,3132.9837999946903,37810,True,
+ListMusic,3134.671600011643,260651,True,
+ListMusicPlaylists,3134.605700004613,1004,True,
+ListUser,3134.854499992798,37810,True,
+ListUserPlaylists,3134.779100000742,640,True,
+ListUser,3133.73230000434,37810,True,
+ListUser,3133.9501999900676,37810,True,
+ListMusicPlaylists,3133.859699999448,580,True,
+ListMusic,3135.8545999974012,260651,True,
+ListMusicPlaylists,3135.9144000016386,579,True,
+ListUserPlaylists,3135.8977000054438,380,True,
+ListUser,3136.6038999985904,37810,True,
+ListMusicPlaylists,3135.0248000089778,605,True,
+ListMusicPlaylists,2879.5650000101887,716,True,
+ListMusicPlaylists,2880.182799999602,1073,True,
+ListMusicPlaylists,2880.040600008215,942,True,
+ListUserPlaylists,2879.8548999911873,138,True,
+ListMusic,2924.839499988593,260651,True,
+ListMusic,2937.837000004947,260651,True,
+ListMusicPlaylists,2937.6780000020517,835,True,
+ListMusicPlaylists,2934.39949999447,1108,True,
+ListUser,2924.3811999913305,37810,True,
+ListUserPlaylists,2923.9696000004187,526,True,
+ListUserPlaylists,2923.598499997752,35,True,
+ListUserPlaylists,2923.24180000287,195,True,
+ListPlaylistMusic,2922.8573000000324,448,True,
+ListUser,2923.4093999984907,37810,True,
+ListMusicPlaylists,2922.455699997954,457,True,
+ListPlaylistMusic,2922.221000000718,713,True,
+ListUser,2922.62889999256,37810,True,
+ListUserPlaylists,2922.382699995069,397,True,
+ListUser,2922.4974999960978,37810,True,
+ListMusicPlaylists,2922.278700003517,1459,True,
+ListMusic,2925.699400002486,260651,True,
+ListMusicPlaylists,2925.539199990453,971,True,
+ListUserPlaylists,2925.303800002439,35,True,
+ListUser,2918.8248999998905,37810,True,
+ListUser,2919.0814000030514,37810,True,
+ListUserPlaylists,2919.007100004819,373,True,
+ListUserPlaylists,2918.923099990934,167,True,
+ListUser,2919.3221000023186,37810,True,
+ListMusicPlaylists,2919.3205000046873,427,True,
+ListUser,2919.8733999946853,37810,True,
+ListPlaylistMusic,2919.8297999973875,816,True,
+ListUserPlaylists,2917.5093000085326,276,True,
+ListMusic,2905.041500009247,260651,True,
+ListMusic,2908.263600009377,260651,True,
+ListPlaylistMusic,2908.0647000082536,612,True,
+ListMusic,2909.8967000027187,260651,True,
+ListMusic,2911.5689000027487,260651,True,
+ListMusic,2914.222499995958,260651,True,
+ListUserPlaylists,2914.113600010751,424,True,
+ListUserPlaylists,2913.9323999988846,640,True,
+ListPlaylistMusic,2913.7421999912476,295,True,
+ListPlaylistMusic,2913.5619000007864,657,True,
+ListUserPlaylists,2913.3639999927254,131,True,
+ListMusicPlaylists,2913.1187000020873,675,True,
+ListMusicPlaylists,2912.954699990223,1228,True,
+ListMusicPlaylists,2912.687100004405,1020,True,
+ListUserPlaylists,2024.452099998598,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2022.0874000078766,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.9142000019783,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2036.7373000044608,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2037.4523999926168,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2036.5941999916686,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2037.0945000031497,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.9014999964274,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.1030999997165,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.2167000023182,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2038.1678999983706,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2039.2905000044266,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.2639999918174,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.4568000008585,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.4626000013668,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2035.6680999975652,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2039.1345999960322,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2036.303400003817,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2031.5781999961473,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2031.4723000046797,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2036.9597999961115,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2040.8839999872725,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2041.3545000046724,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2034.7502999939024,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2040.0595999963116,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.638300000457,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2035.83599999547,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2036.7295000032755,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2037.3453000065638,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2041.1495000007562,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2029.144300002372,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2028.999299989664,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2037.6095999963582,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2036.9313999981387,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2041.07120000117,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2036.710200001835,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.5351000004448,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2045.8473000035156,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2045.9963000030257,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2045.9162999904947,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2045.835300014005,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2021.873499994399,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2039.870400010841,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2045.9030000056373,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2047.66589999781,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2048.0080999986967,312,True,
+ListUser,2051.0256999987178,37810,True,
+ListPlaylistMusic,2037.6318000053288,927,True,
+ListUserPlaylists,2037.297100003343,167,True,
+ListUser,2037.9471999913221,37810,True,
+ListPlaylistMusic,2037.8553999908036,1035,True,
+ListPlaylistMusic,2037.7640999940922,503,True,
+ListMusicPlaylists,2044.5738999987952,830,True,
+ListMusic,2050.822599994717,260651,True,
+ListMusicPlaylists,2050.7931000029203,443,True,
+ListPlaylistMusic,2050.6957000034163,923,True,
+ListUserPlaylists,2047.8125999943586,185,True,
+ListPlaylistMusic,2047.6586000004318,344,True,
+ListUser,2047.69700000179,37810,True,
+ListUserPlaylists,2047.5828999915393,144,True,
+ListPlaylistMusic,2037.7805000025546,401,True,
+ListPlaylistMusic,2037.4124999943888,1081,True,
+ListUserPlaylists,2037.2948000003817,192,True,
+ListMusicPlaylists,2037.2272999957204,1046,True,
+ListPlaylistMusic,2037.3366999992868,709,True,
+ListPlaylistMusic,2037.4006000056397,712,True,
+ListUserPlaylists,2037.4425000045449,126,True,
+ListMusicPlaylists,2017.0102999982191,526,True,
+ListPlaylistMusic,2016.7019999935292,396,True,
+ListUser,2017.640999998548,37810,True,
+ListUserPlaylists,2017.5710000039544,156,True,
+ListUser,2018.1487000081688,37810,True,
+ListMusic,2023.0338999972446,260651,True,
+ListMusicPlaylists,2023.0160000064643,1086,True,
+ListUser,2023.6011000088183,37810,True,
+ListUser,2021.8526999960886,37810,True,
+ListMusicPlaylists,2021.7793000047095,640,True,
+ListUserPlaylists,2021.7024000012316,155,True,
+ListMusic,2025.4529999947408,260651,True,
+ListPlaylistMusic,2025.3231000097003,765,True,
+ListUserPlaylists,2025.2097000047797,421,True,
+ListPlaylistMusic,2025.1057999994373,1075,True,
+ListMusicPlaylists,2025.0032000039937,828,True,
+ListMusic,2028.9330999949016,260651,True,
+ListMusicPlaylists,2028.8729000021704,609,True,
+ListMusicPlaylists,2028.7728999974206,1604,True,
+ListMusic,2030.8149000047706,260651,True,
+ListMusicPlaylists,2030.7300999993458,518,True,
+ListMusic,2033.9038000092842,260651,True,
+ListUser,2034.4863000063924,37810,True,
+ListUserPlaylists,2034.3884000030812,350,True,
+ListPlaylistMusic,2034.231899990118,510,True,
+ListUserPlaylists,2047.5169999990612,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2047.118500006036,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2044.8928999976488,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2047.748800003319,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2046.1516000068514,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2047.5166999967769,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2044.3145000026561,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2046.1325000069337,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2045.1863999915076,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2045.1019000029191,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2045.7998999918345,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2048.9546000026166,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2048.686100009945,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2049.0316999930656,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2049.577199999476,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2048.8649000035366,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2048.8096000044607,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2048.727000001236,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2294.062299988582,1024,True,
+ListUser,2298.5943000094267,37810,True,
+ListMusic,2302.7396999968914,260651,True,
+ListMusic,2306.040999988909,260651,True,
+ListUserPlaylists,2267.8774999949383,459,True,
+ListPlaylistMusic,2258.4484000108205,819,True,
+ListPlaylistMusic,2258.203399993363,608,True,
+ListUserPlaylists,2258.02229999681,122,True,
+ListUserPlaylists,2257.8656999976374,295,True,
+ListMusicPlaylists,2257.3837999952957,629,True,
+ListPlaylistMusic,2257.23730000027,347,True,
+ListMusicPlaylists,2257.097000008798,638,True,
+ListUser,2257.7166999981273,37810,True,
+ListMusic,2261.5763999929186,260651,True,
+ListMusic,2264.3420999957016,260651,True,
+ListMusicPlaylists,2264.2608000023756,281,True,
+ListPlaylistMusic,2264.128900002106,453,True,
+ListMusic,2267.3330000106944,260651,True,
+ListUserPlaylists,2267.258200008655,369,True,
+ListUserPlaylists,2267.0609000051627,259,True,
+ListUser,2261.5600999997696,37810,True,
+ListUserPlaylists,2261.403100012103,278,True,
+ListMusic,2263.986700010719,260651,True,
+ListUserPlaylists,2263.898400007747,35,True,
+ListMusicPlaylists,2263.8130000123056,1431,True,
+ListMusic,2266.4652000094065,260651,True,
+ListUser,2266.879999995581,37810,True,
+ListMusic,2269.3203999951947,260651,True,
+ListPlaylistMusic,2269.2066000017803,509,True,
+ListUserPlaylists,2269.0739999961806,305,True,
+ListUser,2269.4695000100182,37810,True,
+ListMusicPlaylists,2269.369999994524,926,True,
+ListPlaylistMusic,2269.266000002972,1078,True,
+ListMusicPlaylists,2265.3264999971725,127,True,
+ListUserPlaylists,2265.1824000058696,513,True,
+ListPlaylistMusic,2265.0524000055157,1026,True,
+ListUser,2265.4346999916015,37810,True,
+ListMusicPlaylists,2263.5520000039833,468,True,
+ListPlaylistMusic,2263.385999991442,1028,True,
+ListMusicPlaylists,2263.220300010289,615,True,
+ListUser,2263.8567999965744,37810,True,
+ListMusic,2266.7526000004727,260651,True,
+ListMusicPlaylists,2266.6697000095155,651,True,
+ListUser,2266.9545999960974,37810,True,
+ListMusic,2269.641999999294,260651,True,
+ListUser,2270.0649999896996,37810,True,
+ListMusic,2028.9154000056442,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2043.8772000052268,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2030.1837000006344,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2026.543899992248,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2026.6072999947937,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2026.3919999997597,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2028.0561999970814,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2029.928199990536,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2030.6176999874879,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2027.3723999998765,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2029.3691999977455,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2025.557500004652,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2029.607100004796,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2029.0153000096325,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2030.2480000100331,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2029.0829000005033,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2027.7034000027925,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2030.34340000886,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2028.6437000031583,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2028.5413000092376,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2027.612499994575,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2027.526999998372,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2048.173399991356,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2045.0863000005484,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2028.835600009188,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2030.2264000056311,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2031.3980000064475,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2035.9785000036936,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2038.3562999923015,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2031.0518999904161,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2030.5412000016076,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2041.5466999984346,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.3409000060055,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2037.7305000001797,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.4760000015376,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.285499995458,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2033.384100010153,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2032.907900007558,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2033.3800000080373,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2032.4989000073401,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2043.7204999907408,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2040.685100000701,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2038.7942000088515,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2028.900799996336,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2051.948499996797,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2026.9423999998253,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2029.647900009877,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2028.967999998713,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2029.6317000029376,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2027.696899996954,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2028.9698999986285,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2027.7615999948466,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2028.8236000051256,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2028.443300005165,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2027.5548000063282,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2041.141499998048,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2041.2763999920571,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.9858999880962,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2040.5994999891846,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2041.0233000002336,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2040.3871999878902,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2041.8413000006694,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2056.4397999987705,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2498.913600007654,260651,True,
+ListUserPlaylists,2506.3919000094756,173,True,
+ListUserPlaylists,2506.160800010548,826,True,
+ListUser,2506.864199996926,37810,True,
+ListPlaylistMusic,2506.720999997924,555,True,
+ListUser,2507.2271000099136,37810,True,
+ListUser,2507.6973999966867,37810,True,
+ListUserPlaylists,2505.7619999861345,187,True,
+ListUserPlaylists,2495.0993999955244,484,True,
+ListUserPlaylists,2494.82629999693,275,True,
+ListMusicPlaylists,2494.690099993022,788,True,
+ListMusicPlaylists,2494.6048999991035,1054,True,
+ListMusicPlaylists,2494.3358000018634,301,True,
+ListUser,2494.779300002847,37810,True,
+ListMusic,2500.2110000059474,260651,True,
+ListMusicPlaylists,2500.278999999864,488,True,
+ListUser,2500.925599990296,37810,True,
+ListMusicPlaylists,2500.8776000031503,547,True,
+ListUserPlaylists,2500.8124000014504,312,True,
+ListMusicPlaylists,2500.754099994083,704,True,
+ListMusic,2505.7327000104124,260651,True,
+ListMusic,2510.592099992209,260651,True,
+ListMusic,2514.6805999975186,260651,True,
+ListUser,2515.5173999955878,37810,True,
+ListPlaylistMusic,2515.552700002445,763,True,
+ListMusicPlaylists,2515.5352000001585,460,True,
+ListUserPlaylists,2515.485700001591,160,True,
+ListMusicPlaylists,2509.968600003049,882,True,
+ListMusic,2514.306900004158,260651,True,
+ListUserPlaylists,2514.2267999908654,157,True,
+ListUserPlaylists,2514.1182000079425,336,True,
+ListPlaylistMusic,2514.011900013429,657,True,
+ListMusic,2519.0507999941474,260651,True,
+ListUserPlaylists,2517.2340999997687,900,True,
+ListUserPlaylists,2517.084799997974,443,True,
+ListUser,2517.7240000048187,37810,True,
+ListUserPlaylists,2517.653299990343,35,True,
+ListUser,2518.221399994218,37810,True,
+ListMusicPlaylists,2515.2116999961436,964,True,
+ListUserPlaylists,2515.0932999968063,276,True,
+ListMusicPlaylists,2514.9634999979753,816,True,
+ListPlaylistMusic,2513.8584000087576,714,True,
+ListPlaylistMusic,2513.7304999952903,295,True,
+ListUser,2500.2910000039265,37810,True,
+ListPlaylistMusic,2500.014999997802,716,True,
+ListMusicPlaylists,2499.867999998969,567,True,
+ListUser,2500.2571000077296,37810,True,
+ListUser,2259.2135000013513,37810,True,
+ListUserPlaylists,2247.7447999990545,425,True,
+ListUser,2248.898600009852,37810,True,
+ListPlaylistMusic,2248.6881999939214,506,True,
+ListUser,2244.3973000044934,37810,True,
+ListMusic,2249.0110999933677,260651,True,
+ListUserPlaylists,2248.914900003001,579,True,
+ListPlaylistMusic,2248.7824999989243,922,True,
+ListMusicPlaylists,2248.668500003987,578,True,
+ListMusic,2252.3842999944463,260651,True,
+ListUserPlaylists,2252.3208999919007,721,True,
+ListUser,2252.852699995856,37810,True,
+ListMusic,2256.031400000211,260651,True,
+ListUserPlaylists,2251.7619999998715,413,True,
+ListMusic,2254.7001000057207,260651,True,
+ListUserPlaylists,2254.5624999911524,237,True,
+ListUserPlaylists,2254.443900004844,796,True,
+ListUser,2256.6202000016347,37810,True,
+ListMusicPlaylists,2256.458499992732,634,True,
+ListUser,2256.8271000054665,37810,True,
+ListMusicPlaylists,2255.3971000015736,472,True,
+ListMusic,2259.870599998976,260651,True,
+ListPlaylistMusic,2253.71790000645,705,True,
+ListMusicPlaylists,2253.5657999978866,494,True,
+ListUserPlaylists,2253.4325000015087,178,True,
+ListUser,2253.783799998928,37810,True,
+ListMusicPlaylists,2253.691300007631,886,True,
+ListPlaylistMusic,2252.041100000497,768,True,
+ListMusic,2255.1811000012094,260651,True,
+ListPlaylistMusic,2255.082299991045,296,True,
+ListMusic,2258.8200000027427,260651,True,
+ListUserPlaylists,2258.743999991566,184,True,
+ListMusic,2262.133399999584,260651,True,
+ListUser,2262.847400008468,37810,True,
+ListMusic,2266.528799998923,260651,True,
+ListUser,2267.062300001271,37810,True,
+ListMusicPlaylists,2266.970599986962,1113,True,
+ListMusicPlaylists,2266.8585000064922,682,True,
+ListUser,2267.348800000036,37810,True,
+ListPlaylistMusic,2267.245199996978,453,True,
+ListUserPlaylists,2263.950400010799,267,True,
+ListUser,2264.461600003415,37810,True,
+ListMusicPlaylists,2264.306500001112,598,True,
+ListPlaylistMusic,2264.153600001009,714,True,
+ListPlaylistMusic,2262.830399995437,860,True,
+ListUserPlaylists,2262.6805000036256,382,True,
+ListMusicPlaylists,2037.3567000060575,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2021.1765999993077,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2036.431899992749,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2035.207499997341,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2034.8847999994177,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2036.0578000108944,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2035.7315000001108,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2038.419700009399,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2038.130499990075,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2019.4114000041736,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2038.7878000037745,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2016.549699997995,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2034.0758000093047,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2033.6582000018097,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2033.6491000052774,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.1153000014601,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2036.2769000057597,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2037.9348999995273,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2034.7939999919618,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2037.9548000055365,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2034.694900008617,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2035.1288000092609,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2040.0841999944532,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2037.6860999967903,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2035.143999994034,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2037.4960000044666,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2037.8081999951974,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2038.7311000085901,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.9042000062764,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2035.9700999979395,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2035.9068999969168,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2040.0265000062063,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2039.2198000045028,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2036.0558000102174,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.8893000015523,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2033.981100001256,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.5513000035426,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2039.2030000075465,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2037.217100005364,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.843000002089,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2035.0996000051964,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2037.7198999922257,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.0620999892708,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2055.01959999674,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2050.7747999945423,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2037.445599999046,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.104299994302,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2036.2542000075337,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2037.7007000060985,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2039.450800002669,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2038.0118000030052,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.5569000063697,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2042.4922999955015,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2041.21509999095,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2041.6504000022542,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2037.8148000017973,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2037.1564999950351,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2037.059499998577,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2039.7325999947498,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2038.5544000018854,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2025.1676000043517,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2040.062999993097,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2039.0345999912824,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2434.6301999903517,37810,True,
+ListPlaylistMusic,2423.2867999962764,508,True,
+ListUser,2423.623200011207,37810,True,
+ListMusic,2428.2966000027955,260651,True,
+ListUserPlaylists,2428.1964999972843,296,True,
+ListMusic,2432.3472999967635,260651,True,
+ListMusicPlaylists,2432.2807999997167,739,True,
+ListMusic,2436.1748000083026,260651,True,
+ListPlaylistMusic,2436.1036000045715,916,True,
+ListMusicPlaylists,2435.988500001258,791,True,
+ListUserPlaylists,2435.8536999934586,35,True,
+ListUser,2436.1369000107516,37810,True,
+ListMusic,2438.049199990928,260651,True,
+ListMusicPlaylists,2437.9540999943856,997,True,
+ListPlaylistMusic,2444.5799000095576,1024,True,
+ListUser,2444.880400013062,37810,True,
+ListUserPlaylists,2439.795199999935,610,True,
+ListMusic,2443.767899996601,260651,True,
+ListMusic,2447.811499994714,260651,True,
+ListPlaylistMusic,2447.8464999992866,715,True,
+ListUser,2448.476399993524,37810,True,
+ListMusicPlaylists,2446.905200005858,1259,True,
+ListUserPlaylists,2442.2179000102915,35,True,
+ListMusicPlaylists,2441.9204000005266,568,True,
+ListUserPlaylists,2441.81980000576,139,True,
+ListMusic,2444.7457999922335,260651,True,
+ListPlaylistMusic,2444.7018000064418,449,True,
+ListUser,2445.0130999903195,37810,True,
+ListUserPlaylists,2430.213500003447,35,True,
+ListMusicPlaylists,2429.954799998086,837,True,
+ListPlaylistMusic,2429.701200002455,554,True,
+ListUserPlaylists,2429.3895000009798,243,True,
+ListUser,2429.416599989054,37810,True,
+ListMusicPlaylists,2429.1597999981605,294,True,
+ListMusicPlaylists,2428.956499992637,682,True,
+ListMusic,2431.8759000016144,260651,True,
+ListUser,2432.2625000058906,37810,True,
+ListUserPlaylists,2432.1653000079095,270,True,
+ListPlaylistMusic,2432.0536999875912,757,True,
+ListPlaylistMusic,2431.9172999967122,449,True,
+ListPlaylistMusic,2431.7921999900136,400,True,
+ListMusic,2435.686500000884,260651,True,
+ListUser,2436.304300004849,37810,True,
+ListUserPlaylists,2436.2391000031494,287,True,
+ListMusicPlaylists,2436.1318000010215,291,True,
+ListUser,2436.675999997533,37810,True,
+ListMusic,2439.903199992841,260651,True,
+ListPlaylistMusic,2027.9027999931714,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2027.432900009444,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2057.9735999926925,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2103.378200001316,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2076.9574000005377,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2057.6493999978993,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2040.4917999985628,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2118.8836000073934,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2092.538799988688,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2093.1755000056,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2093.8910999975633,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2092.187499991269,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2092.9543000092963,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2074.2035000002943,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2067.8928999986965,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2071.0214000137057,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2069.6795000112616,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2070.4409000027226,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2068.199600005755,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2064.369700005045,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2066.6646999889053,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2088.973800011445,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2069.6876000001794,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2087.257100007264,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2068.7171000026865,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2067.213599992101,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2033.1680999952368,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2069.6076000022003,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2066.453100007493,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2067.082300010952,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2068.9196000021184,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2073.2018999988213,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2069.5381999976235,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2070.182700001169,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2068.460899987258,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2069.4348999968497,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2069.196700002067,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2070.796200001496,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2068.711700005224,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2068.4708999906434,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2070.8946000086144,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2068.687200007844,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2073.469800001476,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2079.3820999970194,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusicPlaylists,2074.7949999931734,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2073.285799997393,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2045.29470000125,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2045.454500010237,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2044.9501999974018,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2055.557300001965,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2059.7759999945993,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2055.445400008466,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2056.756399993901,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2056.038399998215,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2055.7047000038438,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2039.6824999916134,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUser,2055.1923999883,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2057.3599000053946,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2056.139100008295,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2057.292099998449,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListPlaylistMusic,2059.8827000067104,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2059.0309999970486,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListMusic,2061.966300010681,0,False,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.
+ListUserPlaylists,2761.652100001811,492,True,
+ListPlaylistMusic,2748.0752999981632,971,True,
+ListPlaylistMusic,2747.939499997301,865,True,
+ListMusic,2797.2536999877775,260651,True,
+ListMusic,2799.8941999976523,260651,True,
+ListUser,2808.163199995761,37810,True,
+ListUser,2808.885399994324,37810,True,
+ListUser,2809.4859999982873,37810,True,
+ListUserPlaylists,2809.5276999956695,393,True,
+ListUser,2806.7562999931397,37810,True,
+ListMusicPlaylists,2806.6964999889024,1096,True,
+ListMusic,2811.4022000081604,260651,True,
+ListMusicPlaylists,2810.3133000113303,786,True,
+ListUserPlaylists,2810.2749999961816,168,True,
+ListUser,2802.371800004039,37810,True,
+ListMusic,2805.9647000045516,260651,True,
+ListMusicPlaylists,2805.9030000003986,882,True,
+ListMusicPlaylists,2805.8566999970935,860,True,
+ListMusic,2809.302599998773,260651,True,
+ListMusicPlaylists,2807.6459000003524,853,True,
+ListUser,2808.2672000018647,37810,True,
+ListPlaylistMusic,2796.470400004182,1078,True,
+ListUserPlaylists,2796.2559000006877,194,True,
+ListPlaylistMusic,2796.2179000023752,608,True,
+ListMusic,2799.7526999970432,260651,True,
+ListPlaylistMusic,2799.8972999921534,710,True,
+ListMusic,2802.2446999966633,260651,True,
+ListMusicPlaylists,2802.2565999999642,520,True,
+ListUser,2802.9393999895547,37810,True,
+ListMusicPlaylists,2803.10429999372,552,True,
+ListMusicPlaylists,2803.157899994403,301,True,
+ListUser,2803.5569000057876,37810,True,
+ListPlaylistMusic,2800.0693999929354,714,True,
+ListMusic,2801.819300002535,260651,True,
+ListUser,2801.16810000618,37810,True,
+ListUserPlaylists,2800.6457000010414,165,True,
+ListUserPlaylists,2800.5596000002697,219,True,
+ListPlaylistMusic,2800.4995999945095,1079,True,
+ListMusic,2803.647099994123,260651,True,
+ListMusic,2805.617299993173,260651,True,
+ListMusicPlaylists,2805.307400005404,518,True,
+ListPlaylistMusic,2805.2668000018457,764,True,
+ListUserPlaylists,2805.28209998738,255,True,
+ListMusicPlaylists,2805.362300001434,1125,True,
+ListUser,2806.1235999921337,37810,True,
+ListMusic,2809.60629999754,260651,True,
+ListUser,25242.10309999762,37810,True,
+ListMusic,25318.07549999212,260651,True,
+ListUserPlaylists,25323.04479999584,35,True,
+ListMusicPlaylists,25328.305699993507,722,True,
+ListPlaylistMusic,25300.463599996874,660,True,
+ListMusicPlaylists,25277.992800009088,1116,True,
+ListMusicPlaylists,25317.35560001107,472,True,
+ListPlaylistMusic,25319.510999994236,609,True,
+ListPlaylistMusic,25308.448299998417,610,True,
+ListUser,20033.827499995823,37810,True,
+ListPlaylistMusic,20037.333500004024,806,True,
+ListMusicPlaylists,20043.02510000707,549,True,
+ListUser,20060.02369998896,37810,True,
+ListMusic,20138.81860001129,260651,True,
+ListMusic,20212.76460000081,260651,True,
+ListUserPlaylists,20215.628300007666,340,True,
+ListMusicPlaylists,20225.169299999834,989,True,
+ListMusicPlaylists,20272.774500001105,358,True,
+ListUser,20291.361200012034,37810,True,
+ListUserPlaylists,20299.836000005598,35,True,
+ListMusic,20378.699000008055,260651,True,
+ListMusic,20455.524599994533,260651,True,
+ListMusic,20556.51909999142,260651,True,
+ListMusic,20682.97470000107,260651,True,
+ListMusicPlaylists,20683.017399991513,927,True,
+ListUser,20685.895499991602,37810,True,
+ListMusic,20762.931100005517,260651,True,
+ListUser,20778.509199997643,37810,True,
+ListMusicPlaylists,20782.773899991298,637,True,
+ListMusicPlaylists,20789.293100009672,314,True,
+ListUserPlaylists,20795.46890000347,163,True,
+ListUserPlaylists,20833.58259999659,232,True,
+ListMusic,20915.1039999997,260651,True,
+ListMusicPlaylists,20918.3267000044,453,True,
+ListUserPlaylists,20924.368099993444,35,True,
+ListMusicPlaylists,20930.9149000037,721,True,
+ListMusic,21016.317000001436,260651,True,
+ListUser,21019.181999989087,37810,True,
+ListUserPlaylists,21134.267300003557,260,True,
+ListMusic,21140.33520000521,260651,True,
+ListUserPlaylists,21142.265700007556,190,True,
+ListUser,21160.26679999777,37810,True,
+ListUser,21177.255899994634,37810,True,
+ListUserPlaylists,21185.444099988672,343,True,

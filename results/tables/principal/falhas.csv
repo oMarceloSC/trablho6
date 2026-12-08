@@ -1,0 +1,92 @@
+technology,scenario,users,repetition,operation,error,count
+graphql,alta,100,1,ListMusic,timed out,7
+graphql,alta,100,1,ListMusicPlaylists,timed out,6
+graphql,alta,100,1,ListPlaylistMusic,timed out,2
+graphql,alta,100,1,ListUser,timed out,3
+graphql,alta,100,1,ListUserPlaylists,timed out,4
+graphql,alta,100,3,ListMusic,timed out,2
+graphql,alta,100,3,ListMusicPlaylists,timed out,12
+graphql,alta,100,3,ListPlaylistMusic,timed out,4
+graphql,alta,100,3,ListUser,timed out,2
+graphql,alta,100,3,ListUserPlaylists,timed out,2
+graphql,estresse,200,1,ListMusic,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,286
+graphql,estresse,200,1,ListMusic,timed out,16
+graphql,estresse,200,1,ListMusicPlaylists,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,275
+graphql,estresse,200,1,ListMusicPlaylists,timed out,13
+graphql,estresse,200,1,ListPlaylistMusic,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,274
+graphql,estresse,200,1,ListPlaylistMusic,timed out,12
+graphql,estresse,200,1,ListUser,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,282
+graphql,estresse,200,1,ListUser,timed out,19
+graphql,estresse,200,1,ListUserPlaylists,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,276
+graphql,estresse,200,1,ListUserPlaylists,timed out,14
+graphql,estresse,200,2,ListMusic,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,116
+graphql,estresse,200,2,ListMusic,timed out,17
+graphql,estresse,200,2,ListMusicPlaylists,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,97
+graphql,estresse,200,2,ListMusicPlaylists,timed out,17
+graphql,estresse,200,2,ListPlaylistMusic,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,120
+graphql,estresse,200,2,ListPlaylistMusic,timed out,18
+graphql,estresse,200,2,ListUser,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,97
+graphql,estresse,200,2,ListUser,timed out,22
+graphql,estresse,200,2,ListUserPlaylists,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,110
+graphql,estresse,200,2,ListUserPlaylists,timed out,24
+graphql,estresse,200,3,ListMusic,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,93
+graphql,estresse,200,3,ListMusic,timed out,20
+graphql,estresse,200,3,ListMusicPlaylists,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,101
+graphql,estresse,200,3,ListMusicPlaylists,timed out,20
+graphql,estresse,200,3,ListPlaylistMusic,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,108
+graphql,estresse,200,3,ListPlaylistMusic,timed out,14
+graphql,estresse,200,3,ListUser,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,103
+graphql,estresse,200,3,ListUser,timed out,20
+graphql,estresse,200,3,ListUserPlaylists,[Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.,103
+graphql,estresse,200,3,ListUserPlaylists,timed out,24
+soap,alta,100,1,ListMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",3
+soap,alta,100,1,ListMusicPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,alta,100,1,ListPlaylistMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,alta,100,1,ListUser,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",2
+soap,alta,100,1,ListUserPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",5
+soap,alta,100,2,ListMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,alta,100,2,ListMusicPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",2
+soap,alta,100,2,ListUser,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",3
+soap,alta,100,2,ListUserPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,estresse,200,1,ListMusic,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",3
+soap,estresse,200,1,ListMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",3
+soap,estresse,200,1,ListMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",1
+soap,estresse,200,1,ListMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",13
+soap,estresse,200,1,ListMusicPlaylists,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",2
+soap,estresse,200,1,ListMusicPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",7
+soap,estresse,200,1,ListMusicPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",1
+soap,estresse,200,1,ListMusicPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",15
+soap,estresse,200,1,ListPlaylistMusic,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",3
+soap,estresse,200,1,ListPlaylistMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",6
+soap,estresse,200,1,ListPlaylistMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",2
+soap,estresse,200,1,ListPlaylistMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",7
+soap,estresse,200,1,ListUser,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",9
+soap,estresse,200,1,ListUser,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",3
+soap,estresse,200,1,ListUser,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",11
+soap,estresse,200,1,ListUserPlaylists,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",4
+soap,estresse,200,1,ListUserPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",2
+soap,estresse,200,1,ListUserPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",2
+soap,estresse,200,1,ListUserPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",10
+soap,estresse,200,2,ListMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",2
+soap,estresse,200,2,ListMusicPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,estresse,200,2,ListUser,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,estresse,200,2,ListUserPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,estresse,200,3,ListMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",3
+soap,estresse,200,3,ListMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",30
+soap,estresse,200,3,ListMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",38
+soap,estresse,200,3,ListMusicPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",8
+soap,estresse,200,3,ListMusicPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",30
+soap,estresse,200,3,ListMusicPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",19
+soap,estresse,200,3,ListPlaylistMusic,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",5
+soap,estresse,200,3,ListPlaylistMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",27
+soap,estresse,200,3,ListPlaylistMusic,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",32
+soap,estresse,200,3,ListUser,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",5
+soap,estresse,200,3,ListUser,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",28
+soap,estresse,200,3,ListUser,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",32
+soap,estresse,200,3,ListUserPlaylists,"('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",1
+soap,estresse,200,3,ListUserPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPConnection(host='127.0.0.1', port=8002): Failed to establish a new connection: [Errno 10061] [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente.""))",29
+soap,estresse,200,3,ListUserPlaylists,"HTTPConnectionPool(host='127.0.0.1', port=8002): Read timed out. (read timeout=30)",34
+soap,moderada,50,1,ListMusic,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",3
+soap,moderada,50,1,ListMusicPlaylists,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",1
+soap,moderada,50,2,ListUserPlaylists,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",1
+soap,moderada,50,3,ListMusic,"('Connection aborted.', ConnectionAbortedError(10053, 'Uma conexão estabelecida foi anulada pelo software no computador host', None, 10053, None))",1

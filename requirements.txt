@@ -12,3 +12,4 @@ httpx
 locust
 pandas
 matplotlib
+psutil
